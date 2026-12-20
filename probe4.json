@@ -1,0 +1,21 @@
+{
+  "development": {
+    "added_js": 12,
+    "added_excel": 12
+  },
+  "test": {
+    "added_js": 3,
+    "added_excel": 1,
+    "removed_spark": 1
+  },
+  "results": {
+    "eligible": 560,
+    "frequency": 1137,
+    "full": 1219
+  },
+  "delta": 82,
+  "interval": [
+    8,
+    161
+  ]
+}

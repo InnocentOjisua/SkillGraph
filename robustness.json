@@ -1,0 +1,73 @@
+{
+  "Original": {
+    "ads": 559,
+    "frequency": 1131,
+    "full": 1217,
+    "difference": 86,
+    "interval": [
+      11,
+      165
+    ],
+    "equal_role_pp": 0.4453595347547679,
+    "equal_employer_pp": 0.9908496732026144,
+    "leave_one_employer_range": [
+      69,
+      94
+    ]
+  },
+  "Without Software Engineer": {
+    "ads": 406,
+    "frequency": 1090,
+    "full": 1115,
+    "difference": 25,
+    "interval": [
+      -14,
+      67
+    ],
+    "equal_role_pp": 0.2535541645953545,
+    "equal_employer_pp": 0.3869645247657295,
+    "leave_one_employer_range": [
+      17,
+      30
+    ]
+  },
+  "Remove Spark and Workday": {
+    "ads": 559,
+    "frequency": 1157,
+    "full": 1253,
+    "difference": 96,
+    "interval": [
+      22,
+      175
+    ],
+    "equal_role_pp": 0.9073160564938983,
+    "equal_employer_pp": 1.134640522875817,
+    "leave_one_employer_range": [
+      79,
+      104
+    ]
+  },
+  "Remove Spark, Workday and Excel": {
+    "ads": 559,
+    "frequency": 821,
+    "full": 911,
+    "difference": 90,
+    "interval": [
+      10,
+      174
+    ],
+    "equal_role_pp": 0.6551034401508473,
+    "equal_employer_pp": 1.0477124183006536,
+    "leave_one_employer_range": [
+      75,
+      98
+    ]
+  },
+  "task_counts": {
+    "0.35": 595,
+    "0.4": 440,
+    "0.45": 314,
+    "0.5": 193,
+    "0.55": 109
+  }
+}

@@ -1,0 +1,43 @@
+﻿<!doctype html><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>One More | Career Compass</title>
+<style>
+body{background:#f6f5ed;color:#143e36;font:16px/1.5 system-ui;margin:4% auto;padding:0 5%;max-width:970px}header{letter-spacing:2px;font:bold 13px monospace;border-bottom:1px solid;padding-bottom:18px}h1{font:normal clamp(36px,6vw,66px) Georgia;margin:28px 0 12px}button,select{cursor:pointer;color:inherit;border:1px solid #adc1b7;background:transparent;padding:8px 13px;border-radius:24px;font:inherit;margin:3px}button.active,article{background:#103f36;color:white}article{border-radius:18px;padding:25px;margin:22px 0}strong{color:#d2fa82;font:42px Georgia}small{display:block;opacity:.85;margin:10px 0}section{display:grid;grid-template-columns:1fr 1fr;gap:32px}b{display:block;margin:10px 0}i{display:block;height:9px;border-radius:9px;background:#198c71}details{border-top:1px solid #bccac2;padding:12px 0}summary{cursor:pointer}@media(max-width:650px){section{display:block}}
+</style>
+<header>◈ CAREER COMPASS　 /　 HISTORICAL LINKEDIN POSTINGS</header>
+<h1>What should I learn next?</h1>
+Target role <select id="role"></select>
+<p>Select tools you already use. Which one extra tool would complete the most sets of tools mentioned in these ads?</p>
+<div id="chips"></div><div id="out"></div>
+<details><summary>How it works & limitations</summary>
+We match seven title phrases and keep the first copy of each distinct description after normalizing case and whitespace. A fixed dictionary scans descriptions for tool names. SQL includes MySQL and PostgreSQL. Spark includes PySpark. Mentions can be optional, ambiguous or missed. Ads without detected tools are excluded from scoring.
+<p>We group by trimmed lowercase company name and reserve roughly one in four groups by deterministic hash. Missing names share one group. Aliases may split employers. On the remaining ads we count cases where exactly one detected tool is missing. The highest count is optimal for adding one tool under this definition. Ties use alphabetical order. The baseline counts every mention once per ad. Repeated tuning against the comparison group makes it exploratory.</p>
+This measures text coverage only. It cannot establish eligibility, hiring odds, learning costs or current demand.</details>
+<script>
+const data=__DATA__, $=id=>document.getElementById(id), esc=s=>s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;')
+let known=new Set(['SQL','Excel'])
+for(let r of Object.keys(data).sort()) $('role').add(new Option(r,r))
+$('role').value='Data Analyst'
+$('role').onchange=draw
+function test(r){return [...r[1].trim().toLowerCase()].reduce((n,c)=>Math.imul(n^c.charCodeAt(0),16777619),2166136261)%4===0}
+function draw(){
+let all=data[$('role').value], rows=all.filter(r=>Object.keys(r[3]).length), train=rows.filter(r=>!test(r)), hold=rows.filter(test)
+let missing=r=>Object.keys(r[3]).filter(t=>!known.has(t))
+let count=(a,t)=>a.filter(r=>{let m=missing(r);return m.length===1&&m[0]===t}).length
+let freq={},gain={}
+for(let r of train){
+for(let t in r[3])freq[t]=(freq[t]||0)+1
+let m=missing(r);if(m.length===1)gain[m[0]]=(gain[m[0]]||0)+1
+}
+let rank=o=>Object.keys(o).sort((a,b)=>o[b]-o[a]||a.localeCompare(b))
+let tools=rank(freq), base=tools.find(t=>!known.has(t)), top=rank(gain)[0]
+$('chips').replaceChildren()
+for(let t of new Set([...known,...tools])){
+let b=document.createElement('button');b.className=known.has(t)?'active':'';b.textContent=(known.has(t)?'✓ ':'+ ')+t
+b.onclick=()=>{known.has(t)?known.delete(t):known.add(t);draw()};$('chips').append(b)
+}
+let n=train.filter(r=>!missing(r).length).length
+$('out').innerHTML='<small>'+all[0][0]+' to '+all.at(-1)[0]+' · '+rows.length+' of '+all.length+' distinct descriptions contain tracked tools</small>'+
+(top? '<article>Largest gain in the ranking sample<br><strong>'+top+'　+'+gain[top]+' ads</strong><br>All detected tools covered in '+n+' → '+(n+gain[top])+' of '+train.length+' ads.'+(count(hold,top)<count(hold,base)?'<p>Uncertain result. '+base+' covered more additional ads among held-out employers.</p>':'')+'</article><section><div><b>Additional ads by tool</b>'+rank(gain).slice(0,5).map(t=>t+'　+'+gain[t]+'<i style="width:'+100*gain[t]/gain[top]+'%"></i>').join('')+'</div><div><b>Check on '+hold.length+' held-out ads</b>Coverage pick · '+top+'　+'+count(hold,top)+'<p>Most mentioned missing tool · '+base+'　+'+count(hold,base)+'</p>'+(top===base?'Both methods chose the same tool.':'Each gain uses the same starting skills.')+'</div></section><h3>Why '+top+'?</h3>'+train.filter(r=>missing(r).length===1&&missing(r)[0]===top).slice(-4).map(r=>'<details><summary>'+esc(r[2]+' · '+r[1])+'</summary>'+r[0]+' · ID '+r[4]+' · '+Object.keys(r[3]).join(', ')+'<p>…'+esc(r[3][top])+'…</p></details>').join(''):'<article>No single additional tool completes another set in this sample.</article>')
+}
+draw()
+</script>
+

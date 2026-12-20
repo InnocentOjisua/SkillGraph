@@ -1,0 +1,961 @@
+Role,Profile,Budget,Method,Tools,Ads,Gain
+Accountant,Excel SQL,1,Frequency,QuickBooks,115,14
+Accountant,Excel SQL,1,Coverage (12),QuickBooks,115,14
+Accountant,Excel SQL,1,Rank only,QuickBooks,115,14
+Accountant,Excel SQL,1,Rank + text,QuickBooks,115,14
+Accountant,Excel SQL,1,Full coverage,QuickBooks,115,14
+Accountant,Excel SQL,2,Frequency,QuickBooks + SAP,115,21
+Accountant,Excel SQL,2,Coverage (12),QuickBooks + SAP,115,21
+Accountant,Excel SQL,2,Rank only,QuickBooks + SAP,115,21
+Accountant,Excel SQL,2,Rank + text,QuickBooks + SAP,115,21
+Accountant,Excel SQL,2,Full coverage,QuickBooks + SAP,115,21
+Accountant,Excel SQL,3,Frequency,QuickBooks + SAP + NetSuite,115,31
+Accountant,Excel SQL,3,Coverage (12),QuickBooks + SAP + NetSuite,115,31
+Accountant,Excel SQL,3,Rank only,QuickBooks + SAP + NetSuite,115,31
+Accountant,Excel SQL,3,Rank + text,QuickBooks + SAP + NetSuite,115,31
+Accountant,Excel SQL,3,Full coverage,QuickBooks + SAP + NetSuite,115,31
+Accountant,Python SQL,1,Frequency,Excel,115,60
+Accountant,Python SQL,1,Coverage (12),Excel,115,60
+Accountant,Python SQL,1,Rank only,Excel,115,60
+Accountant,Python SQL,1,Rank + text,Excel,115,60
+Accountant,Python SQL,1,Full coverage,Excel,115,60
+Accountant,Python SQL,2,Frequency,Excel + QuickBooks,115,74
+Accountant,Python SQL,2,Coverage (12),Excel + QuickBooks,115,74
+Accountant,Python SQL,2,Rank only,Excel + QuickBooks,115,74
+Accountant,Python SQL,2,Rank + text,Excel + QuickBooks,115,74
+Accountant,Python SQL,2,Full coverage,Excel + QuickBooks,115,74
+Accountant,Python SQL,3,Frequency,Excel + QuickBooks + SAP,115,81
+Accountant,Python SQL,3,Coverage (12),Excel + QuickBooks + SAP,115,81
+Accountant,Python SQL,3,Rank only,Excel + QuickBooks + SAP,115,81
+Accountant,Python SQL,3,Rank + text,Excel + QuickBooks + SAP,115,81
+Accountant,Python SQL,3,Full coverage,Excel + QuickBooks + SAP,115,81
+Accountant,Excel,1,Frequency,QuickBooks,115,14
+Accountant,Excel,1,Coverage (12),QuickBooks,115,14
+Accountant,Excel,1,Rank only,QuickBooks,115,14
+Accountant,Excel,1,Rank + text,QuickBooks,115,14
+Accountant,Excel,1,Full coverage,QuickBooks,115,14
+Accountant,Excel,2,Frequency,QuickBooks + SAP,115,21
+Accountant,Excel,2,Coverage (12),QuickBooks + SAP,115,21
+Accountant,Excel,2,Rank only,QuickBooks + SAP,115,21
+Accountant,Excel,2,Rank + text,QuickBooks + SAP,115,21
+Accountant,Excel,2,Full coverage,QuickBooks + SAP,115,21
+Accountant,Excel,3,Frequency,QuickBooks + SAP + NetSuite,115,31
+Accountant,Excel,3,Coverage (12),QuickBooks + SAP + NetSuite,115,31
+Accountant,Excel,3,Rank only,QuickBooks + SAP + NetSuite,115,31
+Accountant,Excel,3,Rank + text,QuickBooks + SAP + NetSuite,115,31
+Accountant,Excel,3,Full coverage,QuickBooks + SAP + NetSuite,115,31
+Accountant,Python,1,Frequency,Excel,115,60
+Accountant,Python,1,Coverage (12),Excel,115,60
+Accountant,Python,1,Rank only,Excel,115,60
+Accountant,Python,1,Rank + text,Excel,115,60
+Accountant,Python,1,Full coverage,Excel,115,60
+Accountant,Python,2,Frequency,Excel + QuickBooks,115,74
+Accountant,Python,2,Coverage (12),Excel + QuickBooks,115,74
+Accountant,Python,2,Rank only,Excel + QuickBooks,115,74
+Accountant,Python,2,Rank + text,Excel + QuickBooks,115,74
+Accountant,Python,2,Full coverage,Excel + QuickBooks,115,74
+Accountant,Python,3,Frequency,Excel + QuickBooks + SAP,115,81
+Accountant,Python,3,Coverage (12),Excel + QuickBooks + SAP,115,81
+Accountant,Python,3,Rank only,Excel + QuickBooks + SAP,115,81
+Accountant,Python,3,Rank + text,Excel + QuickBooks + SAP,115,81
+Accountant,Python,3,Full coverage,Excel + QuickBooks + SAP,115,81
+Backend Developer,Excel SQL,1,Frequency,AWS,10,0
+Backend Developer,Excel SQL,1,Coverage (12),Java,10,0
+Backend Developer,Excel SQL,1,Rank only,Java,10,0
+Backend Developer,Excel SQL,1,Rank + text,Java,10,0
+Backend Developer,Excel SQL,1,Full coverage,Java,10,0
+Backend Developer,Excel SQL,2,Frequency,AWS + Java,10,0
+Backend Developer,Excel SQL,2,Coverage (12),AWS + Java,10,0
+Backend Developer,Excel SQL,2,Rank only,AWS + Java,10,0
+Backend Developer,Excel SQL,2,Rank + text,AWS + Java,10,0
+Backend Developer,Excel SQL,2,Full coverage,AWS + Java,10,0
+Backend Developer,Excel SQL,3,Frequency,AWS + Java + Docker,10,0
+Backend Developer,Excel SQL,3,Coverage (12),AWS + Java + Python,10,0
+Backend Developer,Excel SQL,3,Rank only,AWS + Java + Python,10,0
+Backend Developer,Excel SQL,3,Rank + text,AWS + Java + Python,10,0
+Backend Developer,Excel SQL,3,Full coverage,AWS + Java + Python,10,0
+Backend Developer,Python SQL,1,Frequency,AWS,10,0
+Backend Developer,Python SQL,1,Coverage (12),Java,10,0
+Backend Developer,Python SQL,1,Rank only,Java,10,0
+Backend Developer,Python SQL,1,Rank + text,Java,10,0
+Backend Developer,Python SQL,1,Full coverage,Java,10,0
+Backend Developer,Python SQL,2,Frequency,AWS + Java,10,0
+Backend Developer,Python SQL,2,Coverage (12),AWS + Java,10,0
+Backend Developer,Python SQL,2,Rank only,AWS + Java,10,0
+Backend Developer,Python SQL,2,Rank + text,AWS + Java,10,0
+Backend Developer,Python SQL,2,Full coverage,AWS + Java,10,0
+Backend Developer,Python SQL,3,Frequency,AWS + Java + Docker,10,0
+Backend Developer,Python SQL,3,Coverage (12),AWS + Java + Azure,10,0
+Backend Developer,Python SQL,3,Rank only,AWS + Java + Node.js,10,0
+Backend Developer,Python SQL,3,Rank + text,AWS + Java + Node.js,10,0
+Backend Developer,Python SQL,3,Full coverage,AWS + Java + Azure,10,0
+Backend Developer,Excel,1,Frequency,AWS,10,0
+Backend Developer,Excel,1,Coverage (12),Java,10,0
+Backend Developer,Excel,1,Rank only,Java,10,0
+Backend Developer,Excel,1,Rank + text,Java,10,0
+Backend Developer,Excel,1,Full coverage,Java,10,0
+Backend Developer,Excel,2,Frequency,AWS + SQL,10,0
+Backend Developer,Excel,2,Coverage (12),AWS + Java,10,0
+Backend Developer,Excel,2,Rank only,AWS + Java,10,0
+Backend Developer,Excel,2,Rank + text,AWS + Java,10,0
+Backend Developer,Excel,2,Full coverage,AWS + Java,10,0
+Backend Developer,Excel,3,Frequency,AWS + SQL + Java,10,0
+Backend Developer,Excel,3,Coverage (12),AWS + SQL + Java,10,0
+Backend Developer,Excel,3,Rank only,AWS + SQL + Java,10,0
+Backend Developer,Excel,3,Rank + text,AWS + SQL + Java,10,0
+Backend Developer,Excel,3,Full coverage,AWS + SQL + Java,10,0
+Backend Developer,Python,1,Frequency,AWS,10,0
+Backend Developer,Python,1,Coverage (12),SQL,10,0
+Backend Developer,Python,1,Rank only,Java,10,0
+Backend Developer,Python,1,Rank + text,SQL,10,0
+Backend Developer,Python,1,Full coverage,SQL,10,0
+Backend Developer,Python,2,Frequency,AWS + SQL,10,0
+Backend Developer,Python,2,Coverage (12),AWS + Java,10,0
+Backend Developer,Python,2,Rank only,SQL + Java,10,0
+Backend Developer,Python,2,Rank + text,SQL + Java,10,0
+Backend Developer,Python,2,Full coverage,AWS + Java,10,0
+Backend Developer,Python,3,Frequency,AWS + SQL + Java,10,0
+Backend Developer,Python,3,Coverage (12),AWS + SQL + Java,10,0
+Backend Developer,Python,3,Rank only,AWS + SQL + Java,10,0
+Backend Developer,Python,3,Rank + text,AWS + SQL + Java,10,0
+Backend Developer,Python,3,Full coverage,AWS + SQL + Java,10,0
+Cloud Engineer,Excel SQL,1,Frequency,Azure,11,1
+Cloud Engineer,Excel SQL,1,Coverage (12),Azure,11,1
+Cloud Engineer,Excel SQL,1,Rank only,Azure,11,1
+Cloud Engineer,Excel SQL,1,Rank + text,Azure,11,1
+Cloud Engineer,Excel SQL,1,Full coverage,Azure,11,1
+Cloud Engineer,Excel SQL,2,Frequency,Azure + AWS,11,1
+Cloud Engineer,Excel SQL,2,Coverage (12),Azure + Python,11,1
+Cloud Engineer,Excel SQL,2,Rank only,Azure + AWS,11,1
+Cloud Engineer,Excel SQL,2,Rank + text,Azure + AWS,11,1
+Cloud Engineer,Excel SQL,2,Full coverage,Azure + Python,11,1
+Cloud Engineer,Excel SQL,3,Frequency,Azure + AWS + Terraform,11,1
+Cloud Engineer,Excel SQL,3,Coverage (12),Azure + AWS + Terraform,11,1
+Cloud Engineer,Excel SQL,3,Rank only,Azure + AWS + Terraform,11,1
+Cloud Engineer,Excel SQL,3,Rank + text,Azure + AWS + Terraform,11,1
+Cloud Engineer,Excel SQL,3,Full coverage,Azure + AWS + Terraform,11,1
+Cloud Engineer,Python SQL,1,Frequency,Azure,11,1
+Cloud Engineer,Python SQL,1,Coverage (12),Azure,11,1
+Cloud Engineer,Python SQL,1,Rank only,Azure,11,1
+Cloud Engineer,Python SQL,1,Rank + text,Azure,11,1
+Cloud Engineer,Python SQL,1,Full coverage,Azure,11,1
+Cloud Engineer,Python SQL,2,Frequency,Azure + AWS,11,1
+Cloud Engineer,Python SQL,2,Coverage (12),Azure + Linux,11,1
+Cloud Engineer,Python SQL,2,Rank only,Azure + AWS,11,1
+Cloud Engineer,Python SQL,2,Rank + text,Azure + AWS,11,1
+Cloud Engineer,Python SQL,2,Full coverage,Azure + Linux,11,1
+Cloud Engineer,Python SQL,3,Frequency,Azure + AWS + Terraform,11,1
+Cloud Engineer,Python SQL,3,Coverage (12),Azure + AWS + Terraform,11,1
+Cloud Engineer,Python SQL,3,Rank only,Azure + AWS + Terraform,11,1
+Cloud Engineer,Python SQL,3,Rank + text,Azure + AWS + Terraform,11,1
+Cloud Engineer,Python SQL,3,Full coverage,Azure + AWS + Terraform,11,1
+Cloud Engineer,Excel,1,Frequency,Azure,11,1
+Cloud Engineer,Excel,1,Coverage (12),Azure,11,1
+Cloud Engineer,Excel,1,Rank only,Azure,11,1
+Cloud Engineer,Excel,1,Rank + text,Azure,11,1
+Cloud Engineer,Excel,1,Full coverage,Azure,11,1
+Cloud Engineer,Excel,2,Frequency,Azure + AWS,11,1
+Cloud Engineer,Excel,2,Coverage (12),Azure + Linux,11,1
+Cloud Engineer,Excel,2,Rank only,Azure + Linux,11,1
+Cloud Engineer,Excel,2,Rank + text,Azure + AWS,11,1
+Cloud Engineer,Excel,2,Full coverage,Azure + Linux,11,1
+Cloud Engineer,Excel,3,Frequency,Azure + AWS + Terraform,11,1
+Cloud Engineer,Excel,3,Coverage (12),Azure + AWS + Terraform,11,1
+Cloud Engineer,Excel,3,Rank only,Azure + AWS + Terraform,11,1
+Cloud Engineer,Excel,3,Rank + text,Azure + AWS + Terraform,11,1
+Cloud Engineer,Excel,3,Full coverage,Azure + AWS + Terraform,11,1
+Cloud Engineer,Python,1,Frequency,Azure,11,1
+Cloud Engineer,Python,1,Coverage (12),Azure,11,1
+Cloud Engineer,Python,1,Rank only,Azure,11,1
+Cloud Engineer,Python,1,Rank + text,Azure,11,1
+Cloud Engineer,Python,1,Full coverage,Azure,11,1
+Cloud Engineer,Python,2,Frequency,Azure + AWS,11,1
+Cloud Engineer,Python,2,Coverage (12),Azure + SQL,11,1
+Cloud Engineer,Python,2,Rank only,Azure + AWS,11,1
+Cloud Engineer,Python,2,Rank + text,Azure + AWS,11,1
+Cloud Engineer,Python,2,Full coverage,Azure + SQL,11,1
+Cloud Engineer,Python,3,Frequency,Azure + AWS + Terraform,11,1
+Cloud Engineer,Python,3,Coverage (12),Azure + Linux + SQL,11,1
+Cloud Engineer,Python,3,Rank only,Azure + AWS + Terraform,11,1
+Cloud Engineer,Python,3,Rank + text,Azure + AWS + Terraform,11,1
+Cloud Engineer,Python,3,Full coverage,Azure + Linux + SQL,11,1
+Database Administrator,Excel SQL,1,Frequency,Oracle,7,2
+Database Administrator,Excel SQL,1,Coverage (12),Unix,7,0
+Database Administrator,Excel SQL,1,Rank only,Oracle,7,2
+Database Administrator,Excel SQL,1,Rank + text,Oracle,7,2
+Database Administrator,Excel SQL,1,Full coverage,Unix,7,0
+Database Administrator,Excel SQL,2,Frequency,Oracle + Azure,7,2
+Database Administrator,Excel SQL,2,Coverage (12),Oracle + Unix,7,2
+Database Administrator,Excel SQL,2,Rank only,Oracle + Unix,7,2
+Database Administrator,Excel SQL,2,Rank + text,Oracle + Unix,7,2
+Database Administrator,Excel SQL,2,Full coverage,Oracle + Unix,7,2
+Database Administrator,Excel SQL,3,Frequency,Oracle + Azure + Python,7,2
+Database Administrator,Excel SQL,3,Coverage (12),Oracle + Azure + Unix,7,2
+Database Administrator,Excel SQL,3,Rank only,Oracle + Azure + Unix,7,2
+Database Administrator,Excel SQL,3,Rank + text,Oracle + Azure + Unix,7,2
+Database Administrator,Excel SQL,3,Full coverage,Oracle + Azure + Unix,7,2
+Database Administrator,Python SQL,1,Frequency,Oracle,7,2
+Database Administrator,Python SQL,1,Coverage (12),Unix,7,0
+Database Administrator,Python SQL,1,Rank only,Oracle,7,2
+Database Administrator,Python SQL,1,Rank + text,Oracle,7,2
+Database Administrator,Python SQL,1,Full coverage,Unix,7,0
+Database Administrator,Python SQL,2,Frequency,Oracle + Azure,7,2
+Database Administrator,Python SQL,2,Coverage (12),Oracle + Unix,7,2
+Database Administrator,Python SQL,2,Rank only,Oracle + Unix,7,2
+Database Administrator,Python SQL,2,Rank + text,Oracle + Unix,7,2
+Database Administrator,Python SQL,2,Full coverage,Oracle + Unix,7,2
+Database Administrator,Python SQL,3,Frequency,Oracle + Azure + AWS,7,2
+Database Administrator,Python SQL,3,Coverage (12),Oracle + Azure + Unix,7,2
+Database Administrator,Python SQL,3,Rank only,Oracle + Azure + Unix,7,2
+Database Administrator,Python SQL,3,Rank + text,Oracle + Azure + Unix,7,2
+Database Administrator,Python SQL,3,Full coverage,Oracle + Azure + Unix,7,2
+Database Administrator,Excel,1,Frequency,SQL,7,1
+Database Administrator,Excel,1,Coverage (12),SQL,7,1
+Database Administrator,Excel,1,Rank only,SQL,7,1
+Database Administrator,Excel,1,Rank + text,SQL,7,1
+Database Administrator,Excel,1,Full coverage,SQL,7,1
+Database Administrator,Excel,2,Frequency,SQL + Oracle,7,3
+Database Administrator,Excel,2,Coverage (12),SQL + Unix,7,1
+Database Administrator,Excel,2,Rank only,SQL + Oracle,7,3
+Database Administrator,Excel,2,Rank + text,SQL + Oracle,7,3
+Database Administrator,Excel,2,Full coverage,SQL + Unix,7,1
+Database Administrator,Excel,3,Frequency,SQL + Oracle + Azure,7,3
+Database Administrator,Excel,3,Coverage (12),SQL + Oracle + Unix,7,3
+Database Administrator,Excel,3,Rank only,SQL + Oracle + Azure,7,3
+Database Administrator,Excel,3,Rank + text,SQL + Oracle + Unix,7,3
+Database Administrator,Excel,3,Full coverage,SQL + Oracle + Unix,7,3
+Database Administrator,Python,1,Frequency,SQL,7,1
+Database Administrator,Python,1,Coverage (12),SQL,7,1
+Database Administrator,Python,1,Rank only,SQL,7,1
+Database Administrator,Python,1,Rank + text,SQL,7,1
+Database Administrator,Python,1,Full coverage,SQL,7,1
+Database Administrator,Python,2,Frequency,SQL + Oracle,7,3
+Database Administrator,Python,2,Coverage (12),SQL + Unix,7,1
+Database Administrator,Python,2,Rank only,SQL + Oracle,7,3
+Database Administrator,Python,2,Rank + text,SQL + Oracle,7,3
+Database Administrator,Python,2,Full coverage,SQL + Unix,7,1
+Database Administrator,Python,3,Frequency,SQL + Oracle + Azure,7,3
+Database Administrator,Python,3,Coverage (12),SQL + Oracle + Unix,7,3
+Database Administrator,Python,3,Rank only,SQL + Oracle + Unix,7,3
+Database Administrator,Python,3,Rank + text,SQL + Oracle + Unix,7,3
+Database Administrator,Python,3,Full coverage,SQL + Oracle + Unix,7,3
+DevOps Engineer,Excel SQL,1,Frequency,AWS,24,1
+DevOps Engineer,Excel SQL,1,Coverage (12),AWS,24,1
+DevOps Engineer,Excel SQL,1,Rank only,AWS,24,1
+DevOps Engineer,Excel SQL,1,Rank + text,AWS,24,1
+DevOps Engineer,Excel SQL,1,Full coverage,AWS,24,1
+DevOps Engineer,Excel SQL,2,Frequency,AWS + Kubernetes,24,1
+DevOps Engineer,Excel SQL,2,Coverage (12),AWS + Terraform,24,1
+DevOps Engineer,Excel SQL,2,Rank only,AWS + Jenkins,24,1
+DevOps Engineer,Excel SQL,2,Rank + text,AWS + Terraform,24,1
+DevOps Engineer,Excel SQL,2,Full coverage,AWS + Terraform,24,1
+DevOps Engineer,Excel SQL,3,Frequency,AWS + Kubernetes + Docker,24,2
+DevOps Engineer,Excel SQL,3,Coverage (12),AWS + Docker + Jenkins,24,2
+DevOps Engineer,Excel SQL,3,Rank only,AWS + Terraform + Jenkins,24,1
+DevOps Engineer,Excel SQL,3,Rank + text,AWS + Terraform + Jenkins,24,1
+DevOps Engineer,Excel SQL,3,Full coverage,AWS + Docker + Jenkins,24,2
+DevOps Engineer,Python SQL,1,Frequency,AWS,24,1
+DevOps Engineer,Python SQL,1,Coverage (12),AWS,24,1
+DevOps Engineer,Python SQL,1,Rank only,AWS,24,1
+DevOps Engineer,Python SQL,1,Rank + text,AWS,24,1
+DevOps Engineer,Python SQL,1,Full coverage,AWS,24,1
+DevOps Engineer,Python SQL,2,Frequency,AWS + Kubernetes,24,1
+DevOps Engineer,Python SQL,2,Coverage (12),AWS + GitHub,24,1
+DevOps Engineer,Python SQL,2,Rank only,AWS + Terraform,24,1
+DevOps Engineer,Python SQL,2,Rank + text,AWS + Terraform,24,1
+DevOps Engineer,Python SQL,2,Full coverage,AWS + GitHub,24,1
+DevOps Engineer,Python SQL,3,Frequency,AWS + Kubernetes + Docker,24,2
+DevOps Engineer,Python SQL,3,Coverage (12),AWS + Terraform + GitHub,24,2
+DevOps Engineer,Python SQL,3,Rank only,AWS + Terraform + Jenkins,24,1
+DevOps Engineer,Python SQL,3,Rank + text,AWS + Terraform + Jenkins,24,1
+DevOps Engineer,Python SQL,3,Full coverage,AWS + Terraform + GitHub,24,2
+DevOps Engineer,Excel,1,Frequency,AWS,24,1
+DevOps Engineer,Excel,1,Coverage (12),Terraform,24,0
+DevOps Engineer,Excel,1,Rank only,Jenkins,24,0
+DevOps Engineer,Excel,1,Rank + text,Terraform,24,0
+DevOps Engineer,Excel,1,Full coverage,Terraform,24,0
+DevOps Engineer,Excel,2,Frequency,AWS + Kubernetes,24,1
+DevOps Engineer,Excel,2,Coverage (12),Docker + Jenkins,24,1
+DevOps Engineer,Excel,2,Rank only,Terraform + Jenkins,24,0
+DevOps Engineer,Excel,2,Rank + text,Terraform + Jenkins,24,0
+DevOps Engineer,Excel,2,Full coverage,Docker + Jenkins,24,1
+DevOps Engineer,Excel,3,Frequency,AWS + Kubernetes + Docker,24,2
+DevOps Engineer,Excel,3,Coverage (12),Docker + Azure + Jenkins,24,1
+DevOps Engineer,Excel,3,Rank only,Docker + Terraform + Jenkins,24,1
+DevOps Engineer,Excel,3,Rank + text,Docker + Terraform + Jenkins,24,1
+DevOps Engineer,Excel,3,Full coverage,Docker + Azure + Jenkins,24,1
+DevOps Engineer,Python,1,Frequency,AWS,24,1
+DevOps Engineer,Python,1,Coverage (12),Terraform,24,0
+DevOps Engineer,Python,1,Rank only,Jenkins,24,0
+DevOps Engineer,Python,1,Rank + text,Terraform,24,0
+DevOps Engineer,Python,1,Full coverage,Terraform,24,0
+DevOps Engineer,Python,2,Frequency,AWS + Kubernetes,24,1
+DevOps Engineer,Python,2,Coverage (12),AWS + GitHub,24,1
+DevOps Engineer,Python,2,Rank only,Terraform + Jenkins,24,0
+DevOps Engineer,Python,2,Rank + text,Terraform + Jenkins,24,0
+DevOps Engineer,Python,2,Full coverage,AWS + GitHub,24,1
+DevOps Engineer,Python,3,Frequency,AWS + Kubernetes + Docker,24,2
+DevOps Engineer,Python,3,Coverage (12),AWS + Terraform + GitHub,24,2
+DevOps Engineer,Python,3,Rank only,Docker + Terraform + Jenkins,24,1
+DevOps Engineer,Python,3,Rank + text,Docker + Terraform + Jenkins,24,1
+DevOps Engineer,Python,3,Full coverage,AWS + Terraform + GitHub,24,2
+Frontend Developer,Excel SQL,1,Frequency,React,13,0
+Frontend Developer,Excel SQL,1,Coverage (12),React,13,0
+Frontend Developer,Excel SQL,1,Rank only,React,13,0
+Frontend Developer,Excel SQL,1,Rank + text,React,13,0
+Frontend Developer,Excel SQL,1,Full coverage,React,13,0
+Frontend Developer,Excel SQL,2,Frequency,React + JavaScript,13,0
+Frontend Developer,Excel SQL,2,Coverage (12),React + TypeScript,13,2
+Frontend Developer,Excel SQL,2,Rank only,React + JavaScript,13,0
+Frontend Developer,Excel SQL,2,Rank + text,React + JavaScript,13,0
+Frontend Developer,Excel SQL,2,Full coverage,React + TypeScript,13,2
+Frontend Developer,Excel SQL,3,Frequency,React + JavaScript + CSS,13,1
+Frontend Developer,Excel SQL,3,Coverage (12),React + JavaScript + TypeScript,13,2
+Frontend Developer,Excel SQL,3,Rank only,React + JavaScript + TypeScript,13,2
+Frontend Developer,Excel SQL,3,Rank + text,React + JavaScript + TypeScript,13,2
+Frontend Developer,Excel SQL,3,Full coverage,React + JavaScript + TypeScript,13,2
+Frontend Developer,Python SQL,1,Frequency,React,13,0
+Frontend Developer,Python SQL,1,Coverage (12),React,13,0
+Frontend Developer,Python SQL,1,Rank only,React,13,0
+Frontend Developer,Python SQL,1,Rank + text,React,13,0
+Frontend Developer,Python SQL,1,Full coverage,React,13,0
+Frontend Developer,Python SQL,2,Frequency,React + JavaScript,13,1
+Frontend Developer,Python SQL,2,Coverage (12),React + TypeScript,13,2
+Frontend Developer,Python SQL,2,Rank only,React + JavaScript,13,1
+Frontend Developer,Python SQL,2,Rank + text,React + JavaScript,13,1
+Frontend Developer,Python SQL,2,Full coverage,React + TypeScript,13,2
+Frontend Developer,Python SQL,3,Frequency,React + JavaScript + CSS,13,2
+Frontend Developer,Python SQL,3,Coverage (12),React + JavaScript + TypeScript,13,3
+Frontend Developer,Python SQL,3,Rank only,React + JavaScript + TypeScript,13,3
+Frontend Developer,Python SQL,3,Rank + text,React + JavaScript + TypeScript,13,3
+Frontend Developer,Python SQL,3,Full coverage,React + JavaScript + TypeScript,13,3
+Frontend Developer,Excel,1,Frequency,React,13,0
+Frontend Developer,Excel,1,Coverage (12),React,13,0
+Frontend Developer,Excel,1,Rank only,React,13,0
+Frontend Developer,Excel,1,Rank + text,React,13,0
+Frontend Developer,Excel,1,Full coverage,React,13,0
+Frontend Developer,Excel,2,Frequency,React + JavaScript,13,0
+Frontend Developer,Excel,2,Coverage (12),React + TypeScript,13,2
+Frontend Developer,Excel,2,Rank only,React + JavaScript,13,0
+Frontend Developer,Excel,2,Rank + text,React + JavaScript,13,0
+Frontend Developer,Excel,2,Full coverage,React + TypeScript,13,2
+Frontend Developer,Excel,3,Frequency,React + JavaScript + CSS,13,1
+Frontend Developer,Excel,3,Coverage (12),React + JavaScript + TypeScript,13,2
+Frontend Developer,Excel,3,Rank only,React + JavaScript + TypeScript,13,2
+Frontend Developer,Excel,3,Rank + text,React + JavaScript + TypeScript,13,2
+Frontend Developer,Excel,3,Full coverage,React + JavaScript + TypeScript,13,2
+Frontend Developer,Python,1,Frequency,React,13,0
+Frontend Developer,Python,1,Coverage (12),React,13,0
+Frontend Developer,Python,1,Rank only,React,13,0
+Frontend Developer,Python,1,Rank + text,React,13,0
+Frontend Developer,Python,1,Full coverage,React,13,0
+Frontend Developer,Python,2,Frequency,React + JavaScript,13,1
+Frontend Developer,Python,2,Coverage (12),React + TypeScript,13,2
+Frontend Developer,Python,2,Rank only,React + JavaScript,13,1
+Frontend Developer,Python,2,Rank + text,React + JavaScript,13,1
+Frontend Developer,Python,2,Full coverage,React + TypeScript,13,2
+Frontend Developer,Python,3,Frequency,React + JavaScript + CSS,13,2
+Frontend Developer,Python,3,Coverage (12),React + JavaScript + TypeScript,13,3
+Frontend Developer,Python,3,Rank only,React + JavaScript + TypeScript,13,3
+Frontend Developer,Python,3,Rank + text,React + JavaScript + TypeScript,13,3
+Frontend Developer,Python,3,Full coverage,React + JavaScript + TypeScript,13,3
+Graphic Designer,Excel SQL,1,Frequency,Photoshop,12,0
+Graphic Designer,Excel SQL,1,Coverage (12),PowerPoint,12,0
+Graphic Designer,Excel SQL,1,Rank only,PowerPoint,12,0
+Graphic Designer,Excel SQL,1,Rank + text,PowerPoint,12,0
+Graphic Designer,Excel SQL,1,Full coverage,PowerPoint,12,0
+Graphic Designer,Excel SQL,2,Frequency,Photoshop + Illustrator,12,0
+Graphic Designer,Excel SQL,2,Coverage (12),PowerPoint + Figma,12,1
+Graphic Designer,Excel SQL,2,Rank only,Photoshop + PowerPoint,12,0
+Graphic Designer,Excel SQL,2,Rank + text,Photoshop + Illustrator,12,0
+Graphic Designer,Excel SQL,2,Full coverage,PowerPoint + Figma,12,1
+Graphic Designer,Excel SQL,3,Frequency,Photoshop + Illustrator + InDesign,12,4
+Graphic Designer,Excel SQL,3,Coverage (12),Photoshop + Illustrator + InDesign,12,4
+Graphic Designer,Excel SQL,3,Rank only,Photoshop + Illustrator + InDesign,12,4
+Graphic Designer,Excel SQL,3,Rank + text,Photoshop + Illustrator + InDesign,12,4
+Graphic Designer,Excel SQL,3,Full coverage,Photoshop + Illustrator + InDesign,12,4
+Graphic Designer,Python SQL,1,Frequency,Photoshop,12,0
+Graphic Designer,Python SQL,1,Coverage (12),PowerPoint,12,0
+Graphic Designer,Python SQL,1,Rank only,PowerPoint,12,0
+Graphic Designer,Python SQL,1,Rank + text,PowerPoint,12,0
+Graphic Designer,Python SQL,1,Full coverage,PowerPoint,12,0
+Graphic Designer,Python SQL,2,Frequency,Photoshop + Illustrator,12,0
+Graphic Designer,Python SQL,2,Coverage (12),PowerPoint + Figma,12,1
+Graphic Designer,Python SQL,2,Rank only,Photoshop + Illustrator,12,0
+Graphic Designer,Python SQL,2,Rank + text,Photoshop + Illustrator,12,0
+Graphic Designer,Python SQL,2,Full coverage,PowerPoint + Figma,12,1
+Graphic Designer,Python SQL,3,Frequency,Photoshop + Illustrator + InDesign,12,4
+Graphic Designer,Python SQL,3,Coverage (12),Photoshop + Illustrator + InDesign,12,4
+Graphic Designer,Python SQL,3,Rank only,Photoshop + Illustrator + InDesign,12,4
+Graphic Designer,Python SQL,3,Rank + text,Photoshop + Illustrator + InDesign,12,4
+Graphic Designer,Python SQL,3,Full coverage,Photoshop + Illustrator + InDesign,12,4
+Graphic Designer,Excel,1,Frequency,Photoshop,12,0
+Graphic Designer,Excel,1,Coverage (12),PowerPoint,12,0
+Graphic Designer,Excel,1,Rank only,PowerPoint,12,0
+Graphic Designer,Excel,1,Rank + text,PowerPoint,12,0
+Graphic Designer,Excel,1,Full coverage,PowerPoint,12,0
+Graphic Designer,Excel,2,Frequency,Photoshop + Illustrator,12,0
+Graphic Designer,Excel,2,Coverage (12),PowerPoint + Figma,12,1
+Graphic Designer,Excel,2,Rank only,Photoshop + PowerPoint,12,0
+Graphic Designer,Excel,2,Rank + text,Photoshop + Illustrator,12,0
+Graphic Designer,Excel,2,Full coverage,PowerPoint + Figma,12,1
+Graphic Designer,Excel,3,Frequency,Photoshop + Illustrator + InDesign,12,4
+Graphic Designer,Excel,3,Coverage (12),Photoshop + Illustrator + InDesign,12,4
+Graphic Designer,Excel,3,Rank only,Photoshop + Illustrator + InDesign,12,4
+Graphic Designer,Excel,3,Rank + text,Photoshop + Illustrator + InDesign,12,4
+Graphic Designer,Excel,3,Full coverage,Photoshop + Illustrator + InDesign,12,4
+Graphic Designer,Python,1,Frequency,Photoshop,12,0
+Graphic Designer,Python,1,Coverage (12),PowerPoint,12,0
+Graphic Designer,Python,1,Rank only,PowerPoint,12,0
+Graphic Designer,Python,1,Rank + text,PowerPoint,12,0
+Graphic Designer,Python,1,Full coverage,PowerPoint,12,0
+Graphic Designer,Python,2,Frequency,Photoshop + Illustrator,12,0
+Graphic Designer,Python,2,Coverage (12),PowerPoint + Figma,12,1
+Graphic Designer,Python,2,Rank only,Photoshop + Illustrator,12,0
+Graphic Designer,Python,2,Rank + text,Photoshop + Illustrator,12,0
+Graphic Designer,Python,2,Full coverage,PowerPoint + Figma,12,1
+Graphic Designer,Python,3,Frequency,Photoshop + Illustrator + InDesign,12,4
+Graphic Designer,Python,3,Coverage (12),Photoshop + Illustrator + InDesign,12,4
+Graphic Designer,Python,3,Rank only,Photoshop + Illustrator + InDesign,12,4
+Graphic Designer,Python,3,Rank + text,Photoshop + Illustrator + InDesign,12,4
+Graphic Designer,Python,3,Full coverage,Photoshop + Illustrator + InDesign,12,4
+Marketing Manager,Excel SQL,1,Frequency,PowerPoint,23,2
+Marketing Manager,Excel SQL,1,Coverage (12),PowerPoint,23,2
+Marketing Manager,Excel SQL,1,Rank only,PowerPoint,23,2
+Marketing Manager,Excel SQL,1,Rank + text,PowerPoint,23,2
+Marketing Manager,Excel SQL,1,Full coverage,PowerPoint,23,2
+Marketing Manager,Excel SQL,2,Frequency,PowerPoint + Salesforce,23,2
+Marketing Manager,Excel SQL,2,Coverage (12),PowerPoint + Salesforce,23,2
+Marketing Manager,Excel SQL,2,Rank only,PowerPoint + Salesforce,23,2
+Marketing Manager,Excel SQL,2,Rank + text,PowerPoint + Salesforce,23,2
+Marketing Manager,Excel SQL,2,Full coverage,PowerPoint + Salesforce,23,2
+Marketing Manager,Excel SQL,3,Frequency,PowerPoint + Salesforce + HubSpot,23,4
+Marketing Manager,Excel SQL,3,Coverage (12),PowerPoint + Salesforce + HubSpot,23,4
+Marketing Manager,Excel SQL,3,Rank only,PowerPoint + Salesforce + Google Analytics,23,5
+Marketing Manager,Excel SQL,3,Rank + text,PowerPoint + Salesforce + HubSpot,23,4
+Marketing Manager,Excel SQL,3,Full coverage,PowerPoint + Salesforce + HubSpot,23,4
+Marketing Manager,Python SQL,1,Frequency,Excel,23,0
+Marketing Manager,Python SQL,1,Coverage (12),Salesforce,23,0
+Marketing Manager,Python SQL,1,Rank only,Excel,23,0
+Marketing Manager,Python SQL,1,Rank + text,Excel,23,0
+Marketing Manager,Python SQL,1,Full coverage,Salesforce,23,0
+Marketing Manager,Python SQL,2,Frequency,Excel + PowerPoint,23,2
+Marketing Manager,Python SQL,2,Coverage (12),Excel + PowerPoint,23,2
+Marketing Manager,Python SQL,2,Rank only,Excel + Salesforce,23,0
+Marketing Manager,Python SQL,2,Rank + text,Excel + PowerPoint,23,2
+Marketing Manager,Python SQL,2,Full coverage,Excel + PowerPoint,23,2
+Marketing Manager,Python SQL,3,Frequency,Excel + PowerPoint + Salesforce,23,2
+Marketing Manager,Python SQL,3,Coverage (12),Excel + PowerPoint + Salesforce,23,2
+Marketing Manager,Python SQL,3,Rank only,Excel + PowerPoint + Salesforce,23,2
+Marketing Manager,Python SQL,3,Rank + text,Excel + PowerPoint + Salesforce,23,2
+Marketing Manager,Python SQL,3,Full coverage,Excel + PowerPoint + Salesforce,23,2
+Marketing Manager,Excel,1,Frequency,PowerPoint,23,2
+Marketing Manager,Excel,1,Coverage (12),PowerPoint,23,2
+Marketing Manager,Excel,1,Rank only,PowerPoint,23,2
+Marketing Manager,Excel,1,Rank + text,PowerPoint,23,2
+Marketing Manager,Excel,1,Full coverage,PowerPoint,23,2
+Marketing Manager,Excel,2,Frequency,PowerPoint + Salesforce,23,2
+Marketing Manager,Excel,2,Coverage (12),PowerPoint + Salesforce,23,2
+Marketing Manager,Excel,2,Rank only,PowerPoint + Salesforce,23,2
+Marketing Manager,Excel,2,Rank + text,PowerPoint + Salesforce,23,2
+Marketing Manager,Excel,2,Full coverage,PowerPoint + Salesforce,23,2
+Marketing Manager,Excel,3,Frequency,PowerPoint + Salesforce + HubSpot,23,4
+Marketing Manager,Excel,3,Coverage (12),PowerPoint + Salesforce + HubSpot,23,4
+Marketing Manager,Excel,3,Rank only,PowerPoint + Salesforce + Google Analytics,23,5
+Marketing Manager,Excel,3,Rank + text,PowerPoint + Salesforce + HubSpot,23,4
+Marketing Manager,Excel,3,Full coverage,PowerPoint + Salesforce + HubSpot,23,4
+Marketing Manager,Python,1,Frequency,Excel,23,0
+Marketing Manager,Python,1,Coverage (12),Salesforce,23,0
+Marketing Manager,Python,1,Rank only,Excel,23,0
+Marketing Manager,Python,1,Rank + text,Excel,23,0
+Marketing Manager,Python,1,Full coverage,Salesforce,23,0
+Marketing Manager,Python,2,Frequency,Excel + PowerPoint,23,2
+Marketing Manager,Python,2,Coverage (12),Excel + PowerPoint,23,2
+Marketing Manager,Python,2,Rank only,Excel + Salesforce,23,0
+Marketing Manager,Python,2,Rank + text,Excel + PowerPoint,23,2
+Marketing Manager,Python,2,Full coverage,Excel + PowerPoint,23,2
+Marketing Manager,Python,3,Frequency,Excel + PowerPoint + Salesforce,23,2
+Marketing Manager,Python,3,Coverage (12),Excel + PowerPoint + Salesforce,23,2
+Marketing Manager,Python,3,Rank only,Excel + PowerPoint + Salesforce,23,2
+Marketing Manager,Python,3,Rank + text,Excel + PowerPoint + Salesforce,23,2
+Marketing Manager,Python,3,Full coverage,Excel + PowerPoint + Salesforce,23,2
+Network Engineer,Excel SQL,1,Frequency,Cisco,19,3
+Network Engineer,Excel SQL,1,Coverage (12),Cisco,19,3
+Network Engineer,Excel SQL,1,Rank only,Cisco,19,3
+Network Engineer,Excel SQL,1,Rank + text,Cisco,19,3
+Network Engineer,Excel SQL,1,Full coverage,Cisco,19,3
+Network Engineer,Excel SQL,2,Frequency,Cisco + Azure,19,3
+Network Engineer,Excel SQL,2,Coverage (12),Cisco + Python,19,4
+Network Engineer,Excel SQL,2,Rank only,Cisco + Python,19,4
+Network Engineer,Excel SQL,2,Rank + text,Cisco + Python,19,4
+Network Engineer,Excel SQL,2,Full coverage,Cisco + Python,19,4
+Network Engineer,Excel SQL,3,Frequency,Cisco + Azure + Python,19,4
+Network Engineer,Excel SQL,3,Coverage (12),Cisco + Python + Linux,19,4
+Network Engineer,Excel SQL,3,Rank only,Cisco + Azure + Python,19,4
+Network Engineer,Excel SQL,3,Rank + text,Cisco + Azure + Python,19,4
+Network Engineer,Excel SQL,3,Full coverage,Cisco + Python + Linux,19,4
+Network Engineer,Python SQL,1,Frequency,Cisco,19,4
+Network Engineer,Python SQL,1,Coverage (12),Cisco,19,4
+Network Engineer,Python SQL,1,Rank only,Cisco,19,4
+Network Engineer,Python SQL,1,Rank + text,Cisco,19,4
+Network Engineer,Python SQL,1,Full coverage,Cisco,19,4
+Network Engineer,Python SQL,2,Frequency,Cisco + Azure,19,4
+Network Engineer,Python SQL,2,Coverage (12),Cisco + Linux,19,4
+Network Engineer,Python SQL,2,Rank only,Cisco + Azure,19,4
+Network Engineer,Python SQL,2,Rank + text,Cisco + Azure,19,4
+Network Engineer,Python SQL,2,Full coverage,Cisco + Linux,19,4
+Network Engineer,Python SQL,3,Frequency,Cisco + Azure + Linux,19,4
+Network Engineer,Python SQL,3,Coverage (12),Cisco + Linux + VMware,19,7
+Network Engineer,Python SQL,3,Rank only,Cisco + Azure + Linux,19,4
+Network Engineer,Python SQL,3,Rank + text,Cisco + Azure + Linux,19,4
+Network Engineer,Python SQL,3,Full coverage,Cisco + Linux + VMware,19,7
+Network Engineer,Excel,1,Frequency,Cisco,19,3
+Network Engineer,Excel,1,Coverage (12),Cisco,19,3
+Network Engineer,Excel,1,Rank only,Cisco,19,3
+Network Engineer,Excel,1,Rank + text,Cisco,19,3
+Network Engineer,Excel,1,Full coverage,Cisco,19,3
+Network Engineer,Excel,2,Frequency,Cisco + Azure,19,3
+Network Engineer,Excel,2,Coverage (12),Cisco + Python,19,4
+Network Engineer,Excel,2,Rank only,Cisco + Python,19,4
+Network Engineer,Excel,2,Rank + text,Cisco + Python,19,4
+Network Engineer,Excel,2,Full coverage,Cisco + Python,19,4
+Network Engineer,Excel,3,Frequency,Cisco + Azure + Python,19,4
+Network Engineer,Excel,3,Coverage (12),Cisco + Python + Linux,19,4
+Network Engineer,Excel,3,Rank only,Cisco + Azure + Python,19,4
+Network Engineer,Excel,3,Rank + text,Cisco + Azure + Python,19,4
+Network Engineer,Excel,3,Full coverage,Cisco + Python + Linux,19,4
+Network Engineer,Python,1,Frequency,Cisco,19,4
+Network Engineer,Python,1,Coverage (12),Cisco,19,4
+Network Engineer,Python,1,Rank only,Cisco,19,4
+Network Engineer,Python,1,Rank + text,Cisco,19,4
+Network Engineer,Python,1,Full coverage,Cisco,19,4
+Network Engineer,Python,2,Frequency,Cisco + Azure,19,4
+Network Engineer,Python,2,Coverage (12),Cisco + Linux,19,4
+Network Engineer,Python,2,Rank only,Cisco + Azure,19,4
+Network Engineer,Python,2,Rank + text,Cisco + Azure,19,4
+Network Engineer,Python,2,Full coverage,Cisco + Linux,19,4
+Network Engineer,Python,3,Frequency,Cisco + Azure + Linux,19,4
+Network Engineer,Python,3,Coverage (12),Cisco + Linux + VMware,19,7
+Network Engineer,Python,3,Rank only,Cisco + Azure + Linux,19,4
+Network Engineer,Python,3,Rank + text,Cisco + Azure + Linux,19,4
+Network Engineer,Python,3,Full coverage,Cisco + Linux + VMware,19,7
+Product Manager,Excel SQL,1,Frequency,Jira,21,2
+Product Manager,Excel SQL,1,Coverage (12),PowerPoint,21,2
+Product Manager,Excel SQL,1,Rank only,Jira,21,2
+Product Manager,Excel SQL,1,Rank + text,Jira,21,2
+Product Manager,Excel SQL,1,Full coverage,PowerPoint,21,2
+Product Manager,Excel SQL,2,Frequency,Jira + Confluence,21,5
+Product Manager,Excel SQL,2,Coverage (12),Jira + Confluence,21,5
+Product Manager,Excel SQL,2,Rank only,Jira + PowerPoint,21,4
+Product Manager,Excel SQL,2,Rank + text,Jira + PowerPoint,21,4
+Product Manager,Excel SQL,2,Full coverage,Jira + Confluence,21,5
+Product Manager,Excel SQL,3,Frequency,Jira + Confluence + PowerPoint,21,7
+Product Manager,Excel SQL,3,Coverage (12),Jira + Confluence + PowerPoint,21,7
+Product Manager,Excel SQL,3,Rank only,Jira + Confluence + PowerPoint,21,7
+Product Manager,Excel SQL,3,Rank + text,Jira + Confluence + PowerPoint,21,7
+Product Manager,Excel SQL,3,Full coverage,Jira + Confluence + PowerPoint,21,7
+Product Manager,Python SQL,1,Frequency,Excel,21,1
+Product Manager,Python SQL,1,Coverage (12),Excel,21,1
+Product Manager,Python SQL,1,Rank only,Excel,21,1
+Product Manager,Python SQL,1,Rank + text,Jira,21,2
+Product Manager,Python SQL,1,Full coverage,Excel,21,1
+Product Manager,Python SQL,2,Frequency,Excel + Jira,21,3
+Product Manager,Python SQL,2,Coverage (12),Jira + Confluence,21,5
+Product Manager,Python SQL,2,Rank only,Excel + Jira,21,3
+Product Manager,Python SQL,2,Rank + text,Excel + Jira,21,3
+Product Manager,Python SQL,2,Full coverage,Jira + Confluence,21,5
+Product Manager,Python SQL,3,Frequency,Excel + Jira + Confluence,21,6
+Product Manager,Python SQL,3,Coverage (12),Excel + Jira + Confluence,21,6
+Product Manager,Python SQL,3,Rank only,Excel + Jira + Confluence,21,6
+Product Manager,Python SQL,3,Rank + text,Excel + Jira + Confluence,21,6
+Product Manager,Python SQL,3,Full coverage,Excel + Jira + Confluence,21,6
+Product Manager,Excel,1,Frequency,SQL,21,2
+Product Manager,Excel,1,Coverage (12),PowerPoint,21,2
+Product Manager,Excel,1,Rank only,Jira,21,2
+Product Manager,Excel,1,Rank + text,Jira,21,2
+Product Manager,Excel,1,Full coverage,PowerPoint,21,2
+Product Manager,Excel,2,Frequency,SQL + Jira,21,4
+Product Manager,Excel,2,Coverage (12),Jira + Confluence,21,5
+Product Manager,Excel,2,Rank only,Jira + PowerPoint,21,4
+Product Manager,Excel,2,Rank + text,Jira + PowerPoint,21,4
+Product Manager,Excel,2,Full coverage,Jira + Confluence,21,5
+Product Manager,Excel,3,Frequency,SQL + Jira + Confluence,21,7
+Product Manager,Excel,3,Coverage (12),Jira + Confluence + PowerPoint,21,7
+Product Manager,Excel,3,Rank only,SQL + Jira + PowerPoint,21,6
+Product Manager,Excel,3,Rank + text,SQL + Jira + PowerPoint,21,6
+Product Manager,Excel,3,Full coverage,Jira + Confluence + PowerPoint,21,7
+Product Manager,Python,1,Frequency,Excel,21,1
+Product Manager,Python,1,Coverage (12),Excel,21,1
+Product Manager,Python,1,Rank only,Excel,21,1
+Product Manager,Python,1,Rank + text,Jira,21,2
+Product Manager,Python,1,Full coverage,Excel,21,1
+Product Manager,Python,2,Frequency,Excel + SQL,21,3
+Product Manager,Python,2,Coverage (12),Jira + Confluence,21,5
+Product Manager,Python,2,Rank only,Excel + Jira,21,3
+Product Manager,Python,2,Rank + text,Excel + Jira,21,3
+Product Manager,Python,2,Full coverage,Jira + Confluence,21,5
+Product Manager,Python,3,Frequency,Excel + SQL + Jira,21,5
+Product Manager,Python,3,Coverage (12),Excel + Jira + Confluence,21,6
+Product Manager,Python,3,Rank only,Excel + SQL + Jira,21,5
+Product Manager,Python,3,Rank + text,Excel + SQL + Jira,21,5
+Product Manager,Python,3,Full coverage,Excel + Jira + Confluence,21,6
+Project Manager,Excel SQL,1,Frequency,MS Project,111,12
+Project Manager,Excel SQL,1,Coverage (12),MS Project,111,12
+Project Manager,Excel SQL,1,Rank only,MS Project,111,12
+Project Manager,Excel SQL,1,Rank + text,MS Project,111,12
+Project Manager,Excel SQL,1,Full coverage,MS Project,111,12
+Project Manager,Excel SQL,2,Frequency,MS Project + PowerPoint,111,18
+Project Manager,Excel SQL,2,Coverage (12),MS Project + PowerPoint,111,18
+Project Manager,Excel SQL,2,Rank only,MS Project + PowerPoint,111,18
+Project Manager,Excel SQL,2,Rank + text,MS Project + PowerPoint,111,18
+Project Manager,Excel SQL,2,Full coverage,MS Project + PowerPoint,111,18
+Project Manager,Excel SQL,3,Frequency,MS Project + PowerPoint + Jira,111,24
+Project Manager,Excel SQL,3,Coverage (12),MS Project + PowerPoint + AutoCAD,111,27
+Project Manager,Excel SQL,3,Rank only,MS Project + PowerPoint + AutoCAD,111,27
+Project Manager,Excel SQL,3,Rank + text,MS Project + PowerPoint + AutoCAD,111,27
+Project Manager,Excel SQL,3,Full coverage,MS Project + PowerPoint + AutoCAD,111,27
+Project Manager,Python SQL,1,Frequency,Excel,111,18
+Project Manager,Python SQL,1,Coverage (12),Excel,111,18
+Project Manager,Python SQL,1,Rank only,Excel,111,18
+Project Manager,Python SQL,1,Rank + text,Excel,111,18
+Project Manager,Python SQL,1,Full coverage,Excel,111,18
+Project Manager,Python SQL,2,Frequency,Excel + MS Project,111,30
+Project Manager,Python SQL,2,Coverage (12),Excel + MS Project,111,30
+Project Manager,Python SQL,2,Rank only,Excel + MS Project,111,30
+Project Manager,Python SQL,2,Rank + text,Excel + MS Project,111,30
+Project Manager,Python SQL,2,Full coverage,Excel + MS Project,111,30
+Project Manager,Python SQL,3,Frequency,Excel + MS Project + PowerPoint,111,36
+Project Manager,Python SQL,3,Coverage (12),Excel + MS Project + PowerPoint,111,36
+Project Manager,Python SQL,3,Rank only,Excel + MS Project + PowerPoint,111,36
+Project Manager,Python SQL,3,Rank + text,Excel + MS Project + PowerPoint,111,36
+Project Manager,Python SQL,3,Full coverage,Excel + MS Project + PowerPoint,111,36
+Project Manager,Excel,1,Frequency,MS Project,111,12
+Project Manager,Excel,1,Coverage (12),MS Project,111,12
+Project Manager,Excel,1,Rank only,MS Project,111,12
+Project Manager,Excel,1,Rank + text,MS Project,111,12
+Project Manager,Excel,1,Full coverage,MS Project,111,12
+Project Manager,Excel,2,Frequency,MS Project + PowerPoint,111,18
+Project Manager,Excel,2,Coverage (12),MS Project + PowerPoint,111,18
+Project Manager,Excel,2,Rank only,MS Project + PowerPoint,111,18
+Project Manager,Excel,2,Rank + text,MS Project + PowerPoint,111,18
+Project Manager,Excel,2,Full coverage,MS Project + PowerPoint,111,18
+Project Manager,Excel,3,Frequency,MS Project + PowerPoint + Jira,111,24
+Project Manager,Excel,3,Coverage (12),MS Project + PowerPoint + AutoCAD,111,27
+Project Manager,Excel,3,Rank only,MS Project + PowerPoint + AutoCAD,111,27
+Project Manager,Excel,3,Rank + text,MS Project + PowerPoint + AutoCAD,111,27
+Project Manager,Excel,3,Full coverage,MS Project + PowerPoint + AutoCAD,111,27
+Project Manager,Python,1,Frequency,Excel,111,18
+Project Manager,Python,1,Coverage (12),Excel,111,18
+Project Manager,Python,1,Rank only,Excel,111,18
+Project Manager,Python,1,Rank + text,Excel,111,18
+Project Manager,Python,1,Full coverage,Excel,111,18
+Project Manager,Python,2,Frequency,Excel + MS Project,111,30
+Project Manager,Python,2,Coverage (12),Excel + MS Project,111,30
+Project Manager,Python,2,Rank only,Excel + MS Project,111,30
+Project Manager,Python,2,Rank + text,Excel + MS Project,111,30
+Project Manager,Python,2,Full coverage,Excel + MS Project,111,30
+Project Manager,Python,3,Frequency,Excel + MS Project + PowerPoint,111,36
+Project Manager,Python,3,Coverage (12),Excel + MS Project + PowerPoint,111,36
+Project Manager,Python,3,Rank only,Excel + MS Project + PowerPoint,111,36
+Project Manager,Python,3,Rank + text,Excel + MS Project + PowerPoint,111,36
+Project Manager,Python,3,Full coverage,Excel + MS Project + PowerPoint,111,36
+Security Analyst,Excel SQL,1,Frequency,Azure,10,0
+Security Analyst,Excel SQL,1,Coverage (12),Workday,10,0
+Security Analyst,Excel SQL,1,Rank only,Workday,10,0
+Security Analyst,Excel SQL,1,Rank + text,Workday,10,0
+Security Analyst,Excel SQL,1,Full coverage,Workday,10,0
+Security Analyst,Excel SQL,2,Frequency,Azure + Splunk,10,1
+Security Analyst,Excel SQL,2,Coverage (12),Splunk + Workday,10,1
+Security Analyst,Excel SQL,2,Rank only,Splunk + Workday,10,1
+Security Analyst,Excel SQL,2,Rank + text,Splunk + Workday,10,1
+Security Analyst,Excel SQL,2,Full coverage,Splunk + Workday,10,1
+Security Analyst,Excel SQL,3,Frequency,Azure + Splunk + AWS,10,2
+Security Analyst,Excel SQL,3,Coverage (12),Splunk + Python + Workday,10,1
+Security Analyst,Excel SQL,3,Rank only,Splunk + Python + Workday,10,1
+Security Analyst,Excel SQL,3,Rank + text,Splunk + Python + Workday,10,1
+Security Analyst,Excel SQL,3,Full coverage,Splunk + Python + Workday,10,1
+Security Analyst,Python SQL,1,Frequency,Azure,10,0
+Security Analyst,Python SQL,1,Coverage (12),Workday,10,0
+Security Analyst,Python SQL,1,Rank only,Workday,10,0
+Security Analyst,Python SQL,1,Rank + text,Workday,10,0
+Security Analyst,Python SQL,1,Full coverage,Workday,10,0
+Security Analyst,Python SQL,2,Frequency,Azure + Splunk,10,1
+Security Analyst,Python SQL,2,Coverage (12),Splunk + Workday,10,1
+Security Analyst,Python SQL,2,Rank only,Splunk + Workday,10,1
+Security Analyst,Python SQL,2,Rank + text,Splunk + Workday,10,1
+Security Analyst,Python SQL,2,Full coverage,Splunk + Workday,10,1
+Security Analyst,Python SQL,3,Frequency,Azure + Splunk + AWS,10,2
+Security Analyst,Python SQL,3,Coverage (12),Splunk + Workday + Bash,10,1
+Security Analyst,Python SQL,3,Rank only,Azure + Splunk + Workday,10,1
+Security Analyst,Python SQL,3,Rank + text,Azure + Splunk + Workday,10,1
+Security Analyst,Python SQL,3,Full coverage,Splunk + Workday + Bash,10,1
+Security Analyst,Excel,1,Frequency,Azure,10,0
+Security Analyst,Excel,1,Coverage (12),Workday,10,0
+Security Analyst,Excel,1,Rank only,Workday,10,0
+Security Analyst,Excel,1,Rank + text,Workday,10,0
+Security Analyst,Excel,1,Full coverage,Workday,10,0
+Security Analyst,Excel,2,Frequency,Azure + Splunk,10,1
+Security Analyst,Excel,2,Coverage (12),Splunk + Workday,10,1
+Security Analyst,Excel,2,Rank only,Splunk + Workday,10,1
+Security Analyst,Excel,2,Rank + text,Splunk + Workday,10,1
+Security Analyst,Excel,2,Full coverage,Splunk + Workday,10,1
+Security Analyst,Excel,3,Frequency,Azure + Splunk + AWS,10,2
+Security Analyst,Excel,3,Coverage (12),Splunk + Python + Workday,10,1
+Security Analyst,Excel,3,Rank only,Splunk + Python + Workday,10,1
+Security Analyst,Excel,3,Rank + text,Splunk + Python + Workday,10,1
+Security Analyst,Excel,3,Full coverage,Splunk + Python + Workday,10,1
+Security Analyst,Python,1,Frequency,Azure,10,0
+Security Analyst,Python,1,Coverage (12),Workday,10,0
+Security Analyst,Python,1,Rank only,Workday,10,0
+Security Analyst,Python,1,Rank + text,Workday,10,0
+Security Analyst,Python,1,Full coverage,Workday,10,0
+Security Analyst,Python,2,Frequency,Azure + Splunk,10,1
+Security Analyst,Python,2,Coverage (12),Splunk + Workday,10,1
+Security Analyst,Python,2,Rank only,Splunk + Workday,10,1
+Security Analyst,Python,2,Rank + text,Splunk + Workday,10,1
+Security Analyst,Python,2,Full coverage,Splunk + Workday,10,1
+Security Analyst,Python,3,Frequency,Azure + Splunk + AWS,10,2
+Security Analyst,Python,3,Coverage (12),Splunk + Workday + Bash,10,1
+Security Analyst,Python,3,Rank only,Azure + Splunk + Workday,10,1
+Security Analyst,Python,3,Rank + text,Azure + Splunk + Workday,10,1
+Security Analyst,Python,3,Full coverage,Splunk + Workday + Bash,10,1
+Software Engineer,Excel SQL,1,Frequency,Java,153,3
+Software Engineer,Excel SQL,1,Coverage (12),C++,153,2
+Software Engineer,Excel SQL,1,Rank only,C++,153,2
+Software Engineer,Excel SQL,1,Rank + text,C++,153,2
+Software Engineer,Excel SQL,1,Full coverage,C++,153,2
+Software Engineer,Excel SQL,2,Frequency,Java + Python,153,4
+Software Engineer,Excel SQL,2,Coverage (12),Python + C++,153,4
+Software Engineer,Excel SQL,2,Rank only,Java + C++,153,5
+Software Engineer,Excel SQL,2,Rank + text,Java + C++,153,5
+Software Engineer,Excel SQL,2,Full coverage,Python + C++,153,4
+Software Engineer,Excel SQL,3,Frequency,Java + Python + AWS,153,5
+Software Engineer,Excel SQL,3,Coverage (12),Java + Python + C++,153,7
+Software Engineer,Excel SQL,3,Rank only,Java + Python + C++,153,7
+Software Engineer,Excel SQL,3,Rank + text,Java + Python + C++,153,7
+Software Engineer,Excel SQL,3,Full coverage,Java + Python + C++,153,7
+Software Engineer,Python SQL,1,Frequency,Java,153,3
+Software Engineer,Python SQL,1,Coverage (12),C++,153,3
+Software Engineer,Python SQL,1,Rank only,C++,153,3
+Software Engineer,Python SQL,1,Rank + text,C++,153,3
+Software Engineer,Python SQL,1,Full coverage,C++,153,3
+Software Engineer,Python SQL,2,Frequency,Java + AWS,153,4
+Software Engineer,Python SQL,2,Coverage (12),Java + C++,153,6
+Software Engineer,Python SQL,2,Rank only,Java + C++,153,6
+Software Engineer,Python SQL,2,Rank + text,Java + C++,153,6
+Software Engineer,Python SQL,2,Full coverage,Java + C++,153,6
+Software Engineer,Python SQL,3,Frequency,Java + AWS + JavaScript,153,4
+Software Engineer,Python SQL,3,Coverage (12),Java + C++ + Linux,153,18
+Software Engineer,Python SQL,3,Rank only,Java + AWS + C++,153,8
+Software Engineer,Python SQL,3,Rank + text,Java + AWS + C++,153,8
+Software Engineer,Python SQL,3,Full coverage,Java + C++ + Linux,153,18
+Software Engineer,Excel,1,Frequency,Java,153,2
+Software Engineer,Excel,1,Coverage (12),C++,153,2
+Software Engineer,Excel,1,Rank only,C++,153,2
+Software Engineer,Excel,1,Rank + text,C++,153,2
+Software Engineer,Excel,1,Full coverage,C++,153,2
+Software Engineer,Excel,2,Frequency,Java + SQL,153,3
+Software Engineer,Excel,2,Coverage (12),Python + C++,153,4
+Software Engineer,Excel,2,Rank only,Java + C++,153,4
+Software Engineer,Excel,2,Rank + text,Java + C++,153,4
+Software Engineer,Excel,2,Full coverage,C++ + Linux,153,11
+Software Engineer,Excel,3,Frequency,Java + SQL + Python,153,4
+Software Engineer,Excel,3,Coverage (12),Java + Python + C++,153,6
+Software Engineer,Excel,3,Rank only,Java + Python + C++,153,6
+Software Engineer,Excel,3,Rank + text,Java + Python + C++,153,6
+Software Engineer,Excel,3,Full coverage,Python + C++ + Linux,153,15
+Software Engineer,Python,1,Frequency,Java,153,2
+Software Engineer,Python,1,Coverage (12),C++,153,3
+Software Engineer,Python,1,Rank only,C++,153,3
+Software Engineer,Python,1,Rank + text,C++,153,3
+Software Engineer,Python,1,Full coverage,C++,153,3
+Software Engineer,Python,2,Frequency,Java + SQL,153,3
+Software Engineer,Python,2,Coverage (12),C++ + Linux,153,14
+Software Engineer,Python,2,Rank only,Java + C++,153,5
+Software Engineer,Python,2,Rank + text,Java + C++,153,5
+Software Engineer,Python,2,Full coverage,C++ + Linux,153,14
+Software Engineer,Python,3,Frequency,Java + SQL + AWS,153,4
+Software Engineer,Python,3,Coverage (12),Java + C++ + Linux,153,17
+Software Engineer,Python,3,Rank only,Java + SQL + C++,153,6
+Software Engineer,Python,3,Rank + text,Java + SQL + C++,153,6
+Software Engineer,Python,3,Full coverage,Java + C++ + Linux,153,17
+Systems Administrator,Excel SQL,1,Frequency,Linux,23,0
+Systems Administrator,Excel SQL,1,Coverage (12),Linux,23,0
+Systems Administrator,Excel SQL,1,Rank only,Linux,23,0
+Systems Administrator,Excel SQL,1,Rank + text,Linux,23,0
+Systems Administrator,Excel SQL,1,Full coverage,Linux,23,0
+Systems Administrator,Excel SQL,2,Frequency,Linux + Active Directory,23,0
+Systems Administrator,Excel SQL,2,Coverage (12),Linux + PowerPoint,23,0
+Systems Administrator,Excel SQL,2,Rank only,Linux + VMware,23,3
+Systems Administrator,Excel SQL,2,Rank + text,Linux + VMware,23,3
+Systems Administrator,Excel SQL,2,Full coverage,Linux + PowerPoint,23,0
+Systems Administrator,Excel SQL,3,Frequency,Linux + Active Directory + VMware,23,3
+Systems Administrator,Excel SQL,3,Coverage (12),Linux + Active Directory + VMware,23,3
+Systems Administrator,Excel SQL,3,Rank only,Linux + Active Directory + VMware,23,3
+Systems Administrator,Excel SQL,3,Rank + text,Linux + Active Directory + VMware,23,3
+Systems Administrator,Excel SQL,3,Full coverage,Linux + Active Directory + VMware,23,3
+Systems Administrator,Python SQL,1,Frequency,Linux,23,0
+Systems Administrator,Python SQL,1,Coverage (12),Linux,23,0
+Systems Administrator,Python SQL,1,Rank only,Linux,23,0
+Systems Administrator,Python SQL,1,Rank + text,Linux,23,0
+Systems Administrator,Python SQL,1,Full coverage,Linux,23,0
+Systems Administrator,Python SQL,2,Frequency,Linux + Active Directory,23,0
+Systems Administrator,Python SQL,2,Coverage (12),Linux + VMware,23,3
+Systems Administrator,Python SQL,2,Rank only,Linux + VMware,23,3
+Systems Administrator,Python SQL,2,Rank + text,Linux + VMware,23,3
+Systems Administrator,Python SQL,2,Full coverage,Linux + VMware,23,3
+Systems Administrator,Python SQL,3,Frequency,Linux + Active Directory + VMware,23,3
+Systems Administrator,Python SQL,3,Coverage (12),Linux + Active Directory + VMware,23,3
+Systems Administrator,Python SQL,3,Rank only,Linux + Active Directory + VMware,23,3
+Systems Administrator,Python SQL,3,Rank + text,Linux + Active Directory + VMware,23,3
+Systems Administrator,Python SQL,3,Full coverage,Linux + Active Directory + VMware,23,3
+Systems Administrator,Excel,1,Frequency,Linux,23,0
+Systems Administrator,Excel,1,Coverage (12),Linux,23,0
+Systems Administrator,Excel,1,Rank only,Linux,23,0
+Systems Administrator,Excel,1,Rank + text,Linux,23,0
+Systems Administrator,Excel,1,Full coverage,Linux,23,0
+Systems Administrator,Excel,2,Frequency,Linux + Active Directory,23,0
+Systems Administrator,Excel,2,Coverage (12),Linux + PowerPoint,23,0
+Systems Administrator,Excel,2,Rank only,Linux + VMware,23,3
+Systems Administrator,Excel,2,Rank + text,Linux + VMware,23,3
+Systems Administrator,Excel,2,Full coverage,Linux + PowerPoint,23,0
+Systems Administrator,Excel,3,Frequency,Linux + Active Directory + VMware,23,3
+Systems Administrator,Excel,3,Coverage (12),Linux + Active Directory + VMware,23,3
+Systems Administrator,Excel,3,Rank only,Linux + Active Directory + VMware,23,3
+Systems Administrator,Excel,3,Rank + text,Linux + Active Directory + VMware,23,3
+Systems Administrator,Excel,3,Full coverage,Linux + Active Directory + VMware,23,3
+Systems Administrator,Python,1,Frequency,Linux,23,0
+Systems Administrator,Python,1,Coverage (12),Linux,23,0
+Systems Administrator,Python,1,Rank only,Linux,23,0
+Systems Administrator,Python,1,Rank + text,Linux,23,0
+Systems Administrator,Python,1,Full coverage,Linux,23,0
+Systems Administrator,Python,2,Frequency,Linux + Active Directory,23,0
+Systems Administrator,Python,2,Coverage (12),Linux + VMware,23,3
+Systems Administrator,Python,2,Rank only,Linux + VMware,23,3
+Systems Administrator,Python,2,Rank + text,Linux + VMware,23,3
+Systems Administrator,Python,2,Full coverage,Linux + VMware,23,3
+Systems Administrator,Python,3,Frequency,Linux + Active Directory + VMware,23,3
+Systems Administrator,Python,3,Coverage (12),Linux + Active Directory + VMware,23,3
+Systems Administrator,Python,3,Rank only,Linux + Active Directory + VMware,23,3
+Systems Administrator,Python,3,Rank + text,Linux + Active Directory + VMware,23,3
+Systems Administrator,Python,3,Full coverage,Linux + Active Directory + VMware,23,3
+UX Designer,Excel SQL,1,Frequency,Figma,5,3
+UX Designer,Excel SQL,1,Coverage (12),Figma,5,3
+UX Designer,Excel SQL,1,Rank only,Figma,5,3
+UX Designer,Excel SQL,1,Rank + text,Figma,5,3
+UX Designer,Excel SQL,1,Full coverage,Figma,5,3
+UX Designer,Excel SQL,2,Frequency,Figma + CSS,5,3
+UX Designer,Excel SQL,2,Coverage (12),Figma + Google Analytics,5,3
+UX Designer,Excel SQL,2,Rank only,Figma + CSS,5,3
+UX Designer,Excel SQL,2,Rank + text,Figma + CSS,5,3
+UX Designer,Excel SQL,2,Full coverage,Figma + Google Analytics,5,3
+UX Designer,Excel SQL,3,Frequency,Figma + CSS + JavaScript,5,3
+UX Designer,Excel SQL,3,Coverage (12),Figma + Photoshop + Google Analytics,5,3
+UX Designer,Excel SQL,3,Rank only,Figma + CSS + JavaScript,5,3
+UX Designer,Excel SQL,3,Rank + text,Figma + CSS + JavaScript,5,3
+UX Designer,Excel SQL,3,Full coverage,Figma + Photoshop + Google Analytics,5,3
+UX Designer,Python SQL,1,Frequency,Figma,5,3
+UX Designer,Python SQL,1,Coverage (12),Figma,5,3
+UX Designer,Python SQL,1,Rank only,Figma,5,3
+UX Designer,Python SQL,1,Rank + text,Figma,5,3
+UX Designer,Python SQL,1,Full coverage,Figma,5,3
+UX Designer,Python SQL,2,Frequency,Figma + CSS,5,3
+UX Designer,Python SQL,2,Coverage (12),Figma + Google Analytics,5,3
+UX Designer,Python SQL,2,Rank only,Figma + CSS,5,3
+UX Designer,Python SQL,2,Rank + text,Figma + CSS,5,3
+UX Designer,Python SQL,2,Full coverage,Figma + Google Analytics,5,3
+UX Designer,Python SQL,3,Frequency,Figma + CSS + JavaScript,5,3
+UX Designer,Python SQL,3,Coverage (12),Figma + Photoshop + Google Analytics,5,3
+UX Designer,Python SQL,3,Rank only,Figma + CSS + JavaScript,5,3
+UX Designer,Python SQL,3,Rank + text,Figma + CSS + JavaScript,5,3
+UX Designer,Python SQL,3,Full coverage,Figma + Photoshop + Google Analytics,5,3
+UX Designer,Excel,1,Frequency,Figma,5,3
+UX Designer,Excel,1,Coverage (12),Figma,5,3
+UX Designer,Excel,1,Rank only,Figma,5,3
+UX Designer,Excel,1,Rank + text,Figma,5,3
+UX Designer,Excel,1,Full coverage,Figma,5,3
+UX Designer,Excel,2,Frequency,Figma + CSS,5,3
+UX Designer,Excel,2,Coverage (12),Figma + Google Analytics,5,3
+UX Designer,Excel,2,Rank only,Figma + CSS,5,3
+UX Designer,Excel,2,Rank + text,Figma + CSS,5,3
+UX Designer,Excel,2,Full coverage,Figma + Google Analytics,5,3
+UX Designer,Excel,3,Frequency,Figma + CSS + JavaScript,5,3
+UX Designer,Excel,3,Coverage (12),Figma + Photoshop + Google Analytics,5,3
+UX Designer,Excel,3,Rank only,Figma + CSS + JavaScript,5,3
+UX Designer,Excel,3,Rank + text,Figma + CSS + JavaScript,5,3
+UX Designer,Excel,3,Full coverage,Figma + Photoshop + Google Analytics,5,3
+UX Designer,Python,1,Frequency,Figma,5,3
+UX Designer,Python,1,Coverage (12),Figma,5,3
+UX Designer,Python,1,Rank only,Figma,5,3
+UX Designer,Python,1,Rank + text,Figma,5,3
+UX Designer,Python,1,Full coverage,Figma,5,3
+UX Designer,Python,2,Frequency,Figma + CSS,5,3
+UX Designer,Python,2,Coverage (12),Figma + Google Analytics,5,3
+UX Designer,Python,2,Rank only,Figma + CSS,5,3
+UX Designer,Python,2,Rank + text,Figma + CSS,5,3
+UX Designer,Python,2,Full coverage,Figma + Google Analytics,5,3
+UX Designer,Python,3,Frequency,Figma + CSS + JavaScript,5,3
+UX Designer,Python,3,Coverage (12),Figma + Photoshop + Google Analytics,5,3
+UX Designer,Python,3,Rank only,Figma + CSS + JavaScript,5,3
+UX Designer,Python,3,Rank + text,Figma + CSS + JavaScript,5,3
+UX Designer,Python,3,Full coverage,Figma + Photoshop + Google Analytics,5,3
+Web Developer,Excel SQL,1,Frequency,HTML,2,0
+Web Developer,Excel SQL,1,Coverage (12),Angular,2,0
+Web Developer,Excel SQL,1,Rank only,Angular,2,0
+Web Developer,Excel SQL,1,Rank + text,Angular,2,0
+Web Developer,Excel SQL,1,Full coverage,Angular,2,0
+Web Developer,Excel SQL,2,Frequency,HTML + CSS,2,0
+Web Developer,Excel SQL,2,Coverage (12),Angular + React,2,0
+Web Developer,Excel SQL,2,Rank only,Angular + React,2,0
+Web Developer,Excel SQL,2,Rank + text,Angular + React,2,0
+Web Developer,Excel SQL,2,Full coverage,Angular + React,2,0
+Web Developer,Excel SQL,3,Frequency,HTML + CSS + JavaScript,2,0
+Web Developer,Excel SQL,3,Coverage (12),HTML + CSS + WordPress,2,0
+Web Developer,Excel SQL,3,Rank only,HTML + Angular + React,2,0
+Web Developer,Excel SQL,3,Rank + text,HTML + Angular + React,2,0
+Web Developer,Excel SQL,3,Full coverage,HTML + CSS + WordPress,2,0
+Web Developer,Python SQL,1,Frequency,HTML,2,0
+Web Developer,Python SQL,1,Coverage (12),Angular,2,0
+Web Developer,Python SQL,1,Rank only,Angular,2,0
+Web Developer,Python SQL,1,Rank + text,Angular,2,0
+Web Developer,Python SQL,1,Full coverage,Angular,2,0
+Web Developer,Python SQL,2,Frequency,HTML + CSS,2,0
+Web Developer,Python SQL,2,Coverage (12),Angular + React,2,0
+Web Developer,Python SQL,2,Rank only,Angular + React,2,0
+Web Developer,Python SQL,2,Rank + text,Angular + React,2,0
+Web Developer,Python SQL,2,Full coverage,Angular + React,2,0
+Web Developer,Python SQL,3,Frequency,HTML + CSS + JavaScript,2,0
+Web Developer,Python SQL,3,Coverage (12),HTML + CSS + WordPress,2,0
+Web Developer,Python SQL,3,Rank only,HTML + Angular + React,2,0
+Web Developer,Python SQL,3,Rank + text,HTML + Angular + React,2,0
+Web Developer,Python SQL,3,Full coverage,HTML + CSS + WordPress,2,0
+Web Developer,Excel,1,Frequency,HTML,2,0
+Web Developer,Excel,1,Coverage (12),Angular,2,0
+Web Developer,Excel,1,Rank only,Angular,2,0
+Web Developer,Excel,1,Rank + text,Angular,2,0
+Web Developer,Excel,1,Full coverage,Angular,2,0
+Web Developer,Excel,2,Frequency,HTML + CSS,2,0
+Web Developer,Excel,2,Coverage (12),Angular + React,2,0
+Web Developer,Excel,2,Rank only,Angular + React,2,0
+Web Developer,Excel,2,Rank + text,Angular + React,2,0
+Web Developer,Excel,2,Full coverage,Angular + React,2,0
+Web Developer,Excel,3,Frequency,HTML + CSS + JavaScript,2,0
+Web Developer,Excel,3,Coverage (12),HTML + CSS + WordPress,2,0
+Web Developer,Excel,3,Rank only,HTML + Angular + React,2,0
+Web Developer,Excel,3,Rank + text,HTML + Angular + React,2,0
+Web Developer,Excel,3,Full coverage,HTML + CSS + WordPress,2,0
+Web Developer,Python,1,Frequency,HTML,2,0
+Web Developer,Python,1,Coverage (12),Angular,2,0
+Web Developer,Python,1,Rank only,Angular,2,0
+Web Developer,Python,1,Rank + text,Angular,2,0
+Web Developer,Python,1,Full coverage,Angular,2,0
+Web Developer,Python,2,Frequency,HTML + CSS,2,0
+Web Developer,Python,2,Coverage (12),Angular + React,2,0
+Web Developer,Python,2,Rank only,Angular + React,2,0
+Web Developer,Python,2,Rank + text,Angular + React,2,0
+Web Developer,Python,2,Full coverage,Angular + React,2,0
+Web Developer,Python,3,Frequency,HTML + CSS + JavaScript,2,0
+Web Developer,Python,3,Coverage (12),HTML + CSS + WordPress,2,0
+Web Developer,Python,3,Rank only,HTML + Angular + React,2,0
+Web Developer,Python,3,Rank + text,HTML + Angular + React,2,0
+Web Developer,Python,3,Full coverage,HTML + CSS + WordPress,2,0

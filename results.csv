@@ -1,0 +1,1261 @@
+Profile,Budget,Role,Fold,Ads,Method,Tools,Gain
+Excel SQL,1,Business Analyst,0,65,Frequency,Jira,12
+Excel SQL,1,Business Analyst,0,65,Coverage,Jira,12
+Excel SQL,1,Business Analyst,0,65,Graph,Power BI,2
+Excel SQL,1,Business Analyst,1,66,Frequency,Jira,9
+Excel SQL,1,Business Analyst,1,66,Coverage,Jira,9
+Excel SQL,1,Business Analyst,1,66,Graph,Power BI,6
+Excel SQL,1,Business Analyst,2,51,Frequency,Jira,16
+Excel SQL,1,Business Analyst,2,51,Coverage,Jira,16
+Excel SQL,1,Business Analyst,2,51,Graph,Power BI,3
+Excel SQL,1,Business Analyst,3,70,Frequency,Jira,13
+Excel SQL,1,Business Analyst,3,70,Coverage,Jira,13
+Excel SQL,1,Business Analyst,3,70,Graph,Power BI,3
+Excel SQL,1,Business Analyst,4,69,Frequency,Jira,11
+Excel SQL,1,Business Analyst,4,69,Coverage,Jira,11
+Excel SQL,1,Business Analyst,4,69,Graph,Tableau,0
+Excel SQL,1,Business Intelligence Analyst,0,6,Frequency,Power BI,0
+Excel SQL,1,Business Intelligence Analyst,0,6,Coverage,Tableau,0
+Excel SQL,1,Business Intelligence Analyst,0,6,Graph,Tableau,0
+Excel SQL,1,Business Intelligence Analyst,1,7,Frequency,Tableau,1
+Excel SQL,1,Business Intelligence Analyst,1,7,Coverage,Tableau,1
+Excel SQL,1,Business Intelligence Analyst,1,7,Graph,Tableau,1
+Excel SQL,1,Business Intelligence Analyst,2,5,Frequency,Tableau,1
+Excel SQL,1,Business Intelligence Analyst,2,5,Coverage,Tableau,1
+Excel SQL,1,Business Intelligence Analyst,2,5,Graph,Tableau,1
+Excel SQL,1,Business Intelligence Analyst,3,5,Frequency,Tableau,0
+Excel SQL,1,Business Intelligence Analyst,3,5,Coverage,Tableau,0
+Excel SQL,1,Business Intelligence Analyst,3,5,Graph,Tableau,0
+Excel SQL,1,Business Intelligence Analyst,4,5,Frequency,Tableau,0
+Excel SQL,1,Business Intelligence Analyst,4,5,Coverage,Tableau,0
+Excel SQL,1,Business Intelligence Analyst,4,5,Graph,Tableau,0
+Excel SQL,1,Data Analyst,0,53,Frequency,Python,3
+Excel SQL,1,Data Analyst,0,53,Coverage,Python,3
+Excel SQL,1,Data Analyst,0,53,Graph,Power BI,3
+Excel SQL,1,Data Analyst,1,65,Frequency,Python,7
+Excel SQL,1,Data Analyst,1,65,Coverage,Python,7
+Excel SQL,1,Data Analyst,1,65,Graph,Python,7
+Excel SQL,1,Data Analyst,2,49,Frequency,Python,4
+Excel SQL,1,Data Analyst,2,49,Coverage,Python,4
+Excel SQL,1,Data Analyst,2,49,Graph,Python,4
+Excel SQL,1,Data Analyst,3,55,Frequency,Python,1
+Excel SQL,1,Data Analyst,3,55,Coverage,Python,1
+Excel SQL,1,Data Analyst,3,55,Graph,Python,1
+Excel SQL,1,Data Analyst,4,67,Frequency,Python,5
+Excel SQL,1,Data Analyst,4,67,Coverage,Python,5
+Excel SQL,1,Data Analyst,4,67,Graph,Tableau,4
+Excel SQL,1,Data Engineer,0,55,Frequency,Python,5
+Excel SQL,1,Data Engineer,0,55,Coverage,Python,5
+Excel SQL,1,Data Engineer,0,55,Graph,Python,5
+Excel SQL,1,Data Engineer,1,64,Frequency,Python,6
+Excel SQL,1,Data Engineer,1,64,Coverage,Python,6
+Excel SQL,1,Data Engineer,1,64,Graph,Python,6
+Excel SQL,1,Data Engineer,2,74,Frequency,Python,1
+Excel SQL,1,Data Engineer,2,74,Coverage,Python,1
+Excel SQL,1,Data Engineer,2,74,Graph,Python,1
+Excel SQL,1,Data Engineer,3,52,Frequency,Python,3
+Excel SQL,1,Data Engineer,3,52,Coverage,Python,3
+Excel SQL,1,Data Engineer,3,52,Graph,Python,3
+Excel SQL,1,Data Engineer,4,76,Frequency,Python,3
+Excel SQL,1,Data Engineer,4,76,Coverage,Python,3
+Excel SQL,1,Data Engineer,4,76,Graph,Python,3
+Excel SQL,1,Data Scientist,0,40,Frequency,Python,10
+Excel SQL,1,Data Scientist,0,40,Coverage,Python,10
+Excel SQL,1,Data Scientist,0,40,Graph,Python,10
+Excel SQL,1,Data Scientist,1,34,Frequency,Python,14
+Excel SQL,1,Data Scientist,1,34,Coverage,Python,14
+Excel SQL,1,Data Scientist,1,34,Graph,Python,14
+Excel SQL,1,Data Scientist,2,34,Frequency,Python,9
+Excel SQL,1,Data Scientist,2,34,Coverage,Python,9
+Excel SQL,1,Data Scientist,2,34,Graph,Python,9
+Excel SQL,1,Data Scientist,3,42,Frequency,Python,8
+Excel SQL,1,Data Scientist,3,42,Coverage,Python,8
+Excel SQL,1,Data Scientist,3,42,Graph,Python,8
+Excel SQL,1,Data Scientist,4,51,Frequency,Python,4
+Excel SQL,1,Data Scientist,4,51,Coverage,Python,4
+Excel SQL,1,Data Scientist,4,51,Graph,Python,4
+Excel SQL,1,Financial Analyst,0,42,Frequency,SAP,10
+Excel SQL,1,Financial Analyst,0,42,Coverage,SAP,10
+Excel SQL,1,Financial Analyst,0,42,Graph,Power BI,3
+Excel SQL,1,Financial Analyst,1,66,Frequency,SAP,11
+Excel SQL,1,Financial Analyst,1,66,Coverage,SAP,11
+Excel SQL,1,Financial Analyst,1,66,Graph,Tableau,0
+Excel SQL,1,Financial Analyst,2,42,Frequency,SAP,7
+Excel SQL,1,Financial Analyst,2,42,Coverage,SAP,7
+Excel SQL,1,Financial Analyst,2,42,Graph,Power BI,3
+Excel SQL,1,Financial Analyst,3,60,Frequency,SAP,12
+Excel SQL,1,Financial Analyst,3,60,Coverage,SAP,12
+Excel SQL,1,Financial Analyst,3,60,Graph,Tableau,1
+Excel SQL,1,Financial Analyst,4,59,Frequency,SAP,5
+Excel SQL,1,Financial Analyst,4,59,Coverage,SAP,5
+Excel SQL,1,Financial Analyst,4,59,Graph,Power BI,5
+Excel SQL,1,Machine Learning Engineer,0,14,Frequency,Python,4
+Excel SQL,1,Machine Learning Engineer,0,14,Coverage,Python,4
+Excel SQL,1,Machine Learning Engineer,0,14,Graph,Python,4
+Excel SQL,1,Machine Learning Engineer,1,18,Frequency,Python,1
+Excel SQL,1,Machine Learning Engineer,1,18,Coverage,Python,1
+Excel SQL,1,Machine Learning Engineer,1,18,Graph,Spark,0
+Excel SQL,1,Machine Learning Engineer,2,11,Frequency,Python,3
+Excel SQL,1,Machine Learning Engineer,2,11,Coverage,Python,3
+Excel SQL,1,Machine Learning Engineer,2,11,Graph,Spark,0
+Excel SQL,1,Machine Learning Engineer,3,14,Frequency,Python,2
+Excel SQL,1,Machine Learning Engineer,3,14,Coverage,Python,2
+Excel SQL,1,Machine Learning Engineer,3,14,Graph,Scala,0
+Excel SQL,1,Machine Learning Engineer,4,14,Frequency,Python,0
+Excel SQL,1,Machine Learning Engineer,4,14,Coverage,Python,0
+Excel SQL,1,Machine Learning Engineer,4,14,Graph,Pandas,0
+Excel SQL,2,Business Analyst,0,65,Frequency,Jira + Power BI,14
+Excel SQL,2,Business Analyst,0,65,Coverage,Jira + Salesforce,15
+Excel SQL,2,Business Analyst,0,65,Graph,Power BI + Tableau,8
+Excel SQL,2,Business Analyst,1,66,Frequency,Jira + Power BI,15
+Excel SQL,2,Business Analyst,1,66,Coverage,Jira + Salesforce,13
+Excel SQL,2,Business Analyst,1,66,Graph,Power BI + Tableau,9
+Excel SQL,2,Business Analyst,2,51,Frequency,Jira + Power BI,19
+Excel SQL,2,Business Analyst,2,51,Coverage,Jira + SAP,16
+Excel SQL,2,Business Analyst,2,51,Graph,Power BI + Tableau,5
+Excel SQL,2,Business Analyst,3,70,Frequency,Jira + Power BI,16
+Excel SQL,2,Business Analyst,3,70,Coverage,Jira + Salesforce,18
+Excel SQL,2,Business Analyst,3,70,Graph,Power BI + Tableau,4
+Excel SQL,2,Business Analyst,4,69,Frequency,Jira + Power BI,12
+Excel SQL,2,Business Analyst,4,69,Coverage,Jira + Salesforce,16
+Excel SQL,2,Business Analyst,4,69,Graph,Power BI + Tableau,1
+Excel SQL,2,Business Intelligence Analyst,0,6,Frequency,Power BI + Tableau,0
+Excel SQL,2,Business Intelligence Analyst,0,6,Coverage,Power BI + Tableau,0
+Excel SQL,2,Business Intelligence Analyst,0,6,Graph,Power BI + Tableau,0
+Excel SQL,2,Business Intelligence Analyst,1,7,Frequency,Tableau + Power BI,2
+Excel SQL,2,Business Intelligence Analyst,1,7,Coverage,Tableau + Power BI,2
+Excel SQL,2,Business Intelligence Analyst,1,7,Graph,Tableau + Power BI,2
+Excel SQL,2,Business Intelligence Analyst,2,5,Frequency,Tableau + Power BI,2
+Excel SQL,2,Business Intelligence Analyst,2,5,Coverage,Tableau + Power BI,2
+Excel SQL,2,Business Intelligence Analyst,2,5,Graph,Tableau + Power BI,2
+Excel SQL,2,Business Intelligence Analyst,3,5,Frequency,Tableau + Power BI,1
+Excel SQL,2,Business Intelligence Analyst,3,5,Coverage,Tableau + Power BI,1
+Excel SQL,2,Business Intelligence Analyst,3,5,Graph,Tableau + SAS,0
+Excel SQL,2,Business Intelligence Analyst,4,5,Frequency,Tableau + Power BI,0
+Excel SQL,2,Business Intelligence Analyst,4,5,Coverage,Tableau + Power BI,0
+Excel SQL,2,Business Intelligence Analyst,4,5,Graph,Tableau + Power BI,0
+Excel SQL,2,Data Analyst,0,53,Frequency,Python + Power BI,7
+Excel SQL,2,Data Analyst,0,53,Coverage,Python + Tableau,9
+Excel SQL,2,Data Analyst,0,53,Graph,Power BI + Tableau,7
+Excel SQL,2,Data Analyst,1,65,Frequency,Python + Tableau,9
+Excel SQL,2,Data Analyst,1,65,Coverage,Python + Tableau,9
+Excel SQL,2,Data Analyst,1,65,Graph,Python + Tableau,9
+Excel SQL,2,Data Analyst,2,49,Frequency,Python + Tableau,8
+Excel SQL,2,Data Analyst,2,49,Coverage,Python + Tableau,8
+Excel SQL,2,Data Analyst,2,49,Graph,Tableau + Power BI,7
+Excel SQL,2,Data Analyst,3,55,Frequency,Python + Tableau,5
+Excel SQL,2,Data Analyst,3,55,Coverage,Python + Tableau,5
+Excel SQL,2,Data Analyst,3,55,Graph,Python + Tableau,5
+Excel SQL,2,Data Analyst,4,67,Frequency,Python + Tableau,13
+Excel SQL,2,Data Analyst,4,67,Coverage,Python + Tableau,13
+Excel SQL,2,Data Analyst,4,67,Graph,Tableau + Power BI,10
+Excel SQL,2,Data Engineer,0,55,Frequency,Python + AWS,6
+Excel SQL,2,Data Engineer,0,55,Coverage,Python + AWS,6
+Excel SQL,2,Data Engineer,0,55,Graph,Python + AWS,6
+Excel SQL,2,Data Engineer,1,64,Frequency,Python + AWS,11
+Excel SQL,2,Data Engineer,1,64,Coverage,Python + Azure,9
+Excel SQL,2,Data Engineer,1,64,Graph,Python + AWS,11
+Excel SQL,2,Data Engineer,2,74,Frequency,Python + AWS,3
+Excel SQL,2,Data Engineer,2,74,Coverage,Python + AWS,3
+Excel SQL,2,Data Engineer,2,74,Graph,Python + AWS,3
+Excel SQL,2,Data Engineer,3,52,Frequency,Python + AWS,3
+Excel SQL,2,Data Engineer,3,52,Coverage,Python + AWS,3
+Excel SQL,2,Data Engineer,3,52,Graph,Python + Spark,5
+Excel SQL,2,Data Engineer,4,76,Frequency,Python + AWS,4
+Excel SQL,2,Data Engineer,4,76,Coverage,Python + AWS,4
+Excel SQL,2,Data Engineer,4,76,Graph,Python + AWS,4
+Excel SQL,2,Data Scientist,0,40,Frequency,Python + Spark,12
+Excel SQL,2,Data Scientist,0,40,Coverage,Python + SAS,10
+Excel SQL,2,Data Scientist,0,40,Graph,Python + Tableau,10
+Excel SQL,2,Data Scientist,1,34,Frequency,Python + Spark,15
+Excel SQL,2,Data Scientist,1,34,Coverage,Python + SAS,15
+Excel SQL,2,Data Scientist,1,34,Graph,Python + Tableau,15
+Excel SQL,2,Data Scientist,2,34,Frequency,Python + Spark,9
+Excel SQL,2,Data Scientist,2,34,Coverage,Python + Spark,9
+Excel SQL,2,Data Scientist,2,34,Graph,Python + Tableau,12
+Excel SQL,2,Data Scientist,3,42,Frequency,Python + Spark,8
+Excel SQL,2,Data Scientist,3,42,Coverage,Python + Spark,8
+Excel SQL,2,Data Scientist,3,42,Graph,Python + SAS,10
+Excel SQL,2,Data Scientist,4,51,Frequency,Python + Tableau,4
+Excel SQL,2,Data Scientist,4,51,Coverage,Python + Tableau,4
+Excel SQL,2,Data Scientist,4,51,Graph,Python + Tableau,4
+Excel SQL,2,Financial Analyst,0,42,Frequency,SAP + Power BI,14
+Excel SQL,2,Financial Analyst,0,42,Coverage,SAP + Power BI,14
+Excel SQL,2,Financial Analyst,0,42,Graph,Power BI + Tableau,5
+Excel SQL,2,Financial Analyst,1,66,Frequency,SAP + Power BI,21
+Excel SQL,2,Financial Analyst,1,66,Coverage,SAP + Power BI,21
+Excel SQL,2,Financial Analyst,1,66,Graph,Power BI + Tableau,9
+Excel SQL,2,Financial Analyst,2,42,Frequency,SAP + Power BI,11
+Excel SQL,2,Financial Analyst,2,42,Coverage,SAP + Power BI,11
+Excel SQL,2,Financial Analyst,2,42,Graph,Power BI + Tableau,8
+Excel SQL,2,Financial Analyst,3,60,Frequency,SAP + Power BI,22
+Excel SQL,2,Financial Analyst,3,60,Coverage,SAP + Power BI,22
+Excel SQL,2,Financial Analyst,3,60,Graph,Power BI + Tableau,9
+Excel SQL,2,Financial Analyst,4,59,Frequency,SAP + Power BI,13
+Excel SQL,2,Financial Analyst,4,59,Coverage,SAP + Power BI,13
+Excel SQL,2,Financial Analyst,4,59,Graph,Power BI + Tableau,8
+Excel SQL,2,Machine Learning Engineer,0,14,Frequency,Python + TensorFlow,4
+Excel SQL,2,Machine Learning Engineer,0,14,Coverage,Python + TensorFlow,4
+Excel SQL,2,Machine Learning Engineer,0,14,Graph,Java + Scala,0
+Excel SQL,2,Machine Learning Engineer,1,18,Frequency,Python + PyTorch,2
+Excel SQL,2,Machine Learning Engineer,1,18,Coverage,Python + PyTorch,2
+Excel SQL,2,Machine Learning Engineer,1,18,Graph,Java + Scala,0
+Excel SQL,2,Machine Learning Engineer,2,11,Frequency,Python + TensorFlow,3
+Excel SQL,2,Machine Learning Engineer,2,11,Coverage,Python + TensorFlow,3
+Excel SQL,2,Machine Learning Engineer,2,11,Graph,Python + PyTorch,5
+Excel SQL,2,Machine Learning Engineer,3,14,Frequency,Python + PyTorch,2
+Excel SQL,2,Machine Learning Engineer,3,14,Coverage,Python + PyTorch,2
+Excel SQL,2,Machine Learning Engineer,3,14,Graph,Pandas + NumPy,0
+Excel SQL,2,Machine Learning Engineer,4,14,Frequency,Python + PyTorch,0
+Excel SQL,2,Machine Learning Engineer,4,14,Coverage,Python + PyTorch,0
+Excel SQL,2,Machine Learning Engineer,4,14,Graph,Pandas + NumPy,0
+Excel SQL,3,Business Analyst,0,65,Frequency,Jira + Power BI + Salesforce,18
+Excel SQL,3,Business Analyst,0,65,Coverage,Jira + Salesforce + SAP,18
+Excel SQL,3,Business Analyst,0,65,Graph,Power BI + Tableau + Python,10
+Excel SQL,3,Business Analyst,1,66,Frequency,Jira + Power BI + Salesforce,19
+Excel SQL,3,Business Analyst,1,66,Coverage,Jira + Salesforce + SAP,18
+Excel SQL,3,Business Analyst,1,66,Graph,Power BI + Tableau + Python,11
+Excel SQL,3,Business Analyst,2,51,Frequency,Jira + Power BI + Tableau,21
+Excel SQL,3,Business Analyst,2,51,Coverage,Jira + SAP + Salesforce,23
+Excel SQL,3,Business Analyst,2,51,Graph,Power BI + Tableau + Python,6
+Excel SQL,3,Business Analyst,3,70,Frequency,Jira + Power BI + Tableau,18
+Excel SQL,3,Business Analyst,3,70,Coverage,Jira + Power BI + Salesforce,22
+Excel SQL,3,Business Analyst,3,70,Graph,Power BI + Tableau + Python,6
+Excel SQL,3,Business Analyst,4,69,Frequency,Jira + Power BI + Tableau,13
+Excel SQL,3,Business Analyst,4,69,Coverage,Jira + Power BI + Salesforce,17
+Excel SQL,3,Business Analyst,4,69,Graph,Power BI + Tableau + Python,3
+Excel SQL,3,Business Intelligence Analyst,0,6,Frequency,Power BI + Tableau + Python,0
+Excel SQL,3,Business Intelligence Analyst,0,6,Coverage,Power BI + Tableau + Python,0
+Excel SQL,3,Business Intelligence Analyst,0,6,Graph,Power BI + Tableau + Python,0
+Excel SQL,3,Business Intelligence Analyst,1,7,Frequency,Tableau + Power BI + Python,3
+Excel SQL,3,Business Intelligence Analyst,1,7,Coverage,Tableau + Power BI + Python,3
+Excel SQL,3,Business Intelligence Analyst,1,7,Graph,Tableau + Power BI + Python,3
+Excel SQL,3,Business Intelligence Analyst,2,5,Frequency,Tableau + Power BI + Python,2
+Excel SQL,3,Business Intelligence Analyst,2,5,Coverage,Tableau + Power BI + Python,2
+Excel SQL,3,Business Intelligence Analyst,2,5,Graph,Tableau + Power BI + Python,2
+Excel SQL,3,Business Intelligence Analyst,3,5,Frequency,Tableau + Power BI + Python,2
+Excel SQL,3,Business Intelligence Analyst,3,5,Coverage,Tableau + Power BI + Python,2
+Excel SQL,3,Business Intelligence Analyst,3,5,Graph,Tableau + Power BI + Python,2
+Excel SQL,3,Business Intelligence Analyst,4,5,Frequency,Tableau + Power BI + Python,2
+Excel SQL,3,Business Intelligence Analyst,4,5,Coverage,Tableau + Power BI + Python,2
+Excel SQL,3,Business Intelligence Analyst,4,5,Graph,Tableau + Power BI + Python,2
+Excel SQL,3,Data Analyst,0,53,Frequency,Python + Power BI + Tableau,14
+Excel SQL,3,Data Analyst,0,53,Coverage,Python + Power BI + Tableau,14
+Excel SQL,3,Data Analyst,0,53,Graph,Python + Power BI + Tableau,14
+Excel SQL,3,Data Analyst,1,65,Frequency,Python + Tableau + Power BI,19
+Excel SQL,3,Data Analyst,1,65,Coverage,Python + Tableau + Power BI,19
+Excel SQL,3,Data Analyst,1,65,Graph,Python + Tableau + Power BI,19
+Excel SQL,3,Data Analyst,2,49,Frequency,Python + Tableau + Power BI,16
+Excel SQL,3,Data Analyst,2,49,Coverage,Python + Tableau + Power BI,16
+Excel SQL,3,Data Analyst,2,49,Graph,Python + Tableau + Power BI,16
+Excel SQL,3,Data Analyst,3,55,Frequency,Python + Tableau + Power BI,8
+Excel SQL,3,Data Analyst,3,55,Coverage,Python + Tableau + Power BI,8
+Excel SQL,3,Data Analyst,3,55,Graph,Python + Tableau + Power BI,8
+Excel SQL,3,Data Analyst,4,67,Frequency,Python + Tableau + Power BI,21
+Excel SQL,3,Data Analyst,4,67,Coverage,Python + Tableau + Power BI,21
+Excel SQL,3,Data Analyst,4,67,Graph,Python + Tableau + Power BI,21
+Excel SQL,3,Data Engineer,0,55,Frequency,Python + AWS + Azure,7
+Excel SQL,3,Data Engineer,0,55,Coverage,Python + AWS + Azure,7
+Excel SQL,3,Data Engineer,0,55,Graph,Python + AWS + Spark,7
+Excel SQL,3,Data Engineer,1,64,Frequency,Python + AWS + Spark,12
+Excel SQL,3,Data Engineer,1,64,Coverage,Python + AWS + Azure,14
+Excel SQL,3,Data Engineer,1,64,Graph,Python + AWS + Spark,12
+Excel SQL,3,Data Engineer,2,74,Frequency,Python + AWS + Spark,3
+Excel SQL,3,Data Engineer,2,74,Coverage,Python + AWS + Azure,6
+Excel SQL,3,Data Engineer,2,74,Graph,Python + AWS + Spark,3
+Excel SQL,3,Data Engineer,3,52,Frequency,Python + AWS + Azure,3
+Excel SQL,3,Data Engineer,3,52,Coverage,Python + AWS + Azure,3
+Excel SQL,3,Data Engineer,3,52,Graph,Python + AWS + Spark,5
+Excel SQL,3,Data Engineer,4,76,Frequency,Python + AWS + Spark,6
+Excel SQL,3,Data Engineer,4,76,Coverage,Python + AWS + Azure,8
+Excel SQL,3,Data Engineer,4,76,Graph,Python + AWS + Spark,6
+Excel SQL,3,Data Scientist,0,40,Frequency,Python + Spark + AWS,13
+Excel SQL,3,Data Scientist,0,40,Coverage,Python + Tableau + SAS,10
+Excel SQL,3,Data Scientist,0,40,Graph,Python + Tableau + Power BI,12
+Excel SQL,3,Data Scientist,1,34,Frequency,Python + Spark + AWS,16
+Excel SQL,3,Data Scientist,1,34,Coverage,Python + Spark + SAS,16
+Excel SQL,3,Data Scientist,1,34,Graph,Python + Tableau + Power BI,15
+Excel SQL,3,Data Scientist,2,34,Frequency,Python + Spark + AWS,9
+Excel SQL,3,Data Scientist,2,34,Coverage,Python + Spark + SAS,11
+Excel SQL,3,Data Scientist,2,34,Graph,Python + Tableau + Power BI,13
+Excel SQL,3,Data Scientist,3,42,Frequency,Python + Spark + AWS,8
+Excel SQL,3,Data Scientist,3,42,Coverage,Python + Spark + SAS,10
+Excel SQL,3,Data Scientist,3,42,Graph,Python + Tableau + Power BI,11
+Excel SQL,3,Data Scientist,4,51,Frequency,Python + Tableau + Spark,8
+Excel SQL,3,Data Scientist,4,51,Coverage,Python + Tableau + SAS,7
+Excel SQL,3,Data Scientist,4,51,Graph,Python + Tableau + Power BI,5
+Excel SQL,3,Financial Analyst,0,42,Frequency,SAP + Power BI + Tableau,17
+Excel SQL,3,Financial Analyst,0,42,Coverage,SAP + Power BI + Tableau,17
+Excel SQL,3,Financial Analyst,0,42,Graph,SAP + Power BI + Tableau,17
+Excel SQL,3,Financial Analyst,1,66,Frequency,SAP + Power BI + Tableau,23
+Excel SQL,3,Financial Analyst,1,66,Coverage,SAP + Power BI + Tableau,23
+Excel SQL,3,Financial Analyst,1,66,Graph,SAP + Power BI + Tableau,23
+Excel SQL,3,Financial Analyst,2,42,Frequency,SAP + Power BI + Tableau,16
+Excel SQL,3,Financial Analyst,2,42,Coverage,SAP + Power BI + Tableau,16
+Excel SQL,3,Financial Analyst,2,42,Graph,SAP + Power BI + Tableau,16
+Excel SQL,3,Financial Analyst,3,60,Frequency,SAP + Power BI + Tableau,25
+Excel SQL,3,Financial Analyst,3,60,Coverage,SAP + Power BI + Tableau,25
+Excel SQL,3,Financial Analyst,3,60,Graph,SAP + Power BI + Tableau,25
+Excel SQL,3,Financial Analyst,4,59,Frequency,SAP + Power BI + Tableau,19
+Excel SQL,3,Financial Analyst,4,59,Coverage,SAP + Power BI + Tableau,19
+Excel SQL,3,Financial Analyst,4,59,Graph,SAP + Power BI + Tableau,19
+Excel SQL,3,Machine Learning Engineer,0,14,Frequency,Python + TensorFlow + PyTorch,5
+Excel SQL,3,Machine Learning Engineer,0,14,Coverage,Python + TensorFlow + PyTorch,5
+Excel SQL,3,Machine Learning Engineer,0,14,Graph,Python + TensorFlow + PyTorch,5
+Excel SQL,3,Machine Learning Engineer,1,18,Frequency,Python + PyTorch + TensorFlow,4
+Excel SQL,3,Machine Learning Engineer,1,18,Coverage,Python + PyTorch + TensorFlow,4
+Excel SQL,3,Machine Learning Engineer,1,18,Graph,Java + Scala + Spark,0
+Excel SQL,3,Machine Learning Engineer,2,11,Frequency,Python + TensorFlow + PyTorch,6
+Excel SQL,3,Machine Learning Engineer,2,11,Coverage,Python + TensorFlow + PyTorch,6
+Excel SQL,3,Machine Learning Engineer,2,11,Graph,Python + TensorFlow + PyTorch,6
+Excel SQL,3,Machine Learning Engineer,3,14,Frequency,Python + PyTorch + TensorFlow,2
+Excel SQL,3,Machine Learning Engineer,3,14,Coverage,Python + PyTorch + TensorFlow,2
+Excel SQL,3,Machine Learning Engineer,3,14,Graph,Python + PyTorch + TensorFlow,2
+Excel SQL,3,Machine Learning Engineer,4,14,Frequency,Python + PyTorch + TensorFlow,1
+Excel SQL,3,Machine Learning Engineer,4,14,Coverage,Python + PyTorch + TensorFlow,1
+Excel SQL,3,Machine Learning Engineer,4,14,Graph,Python + PyTorch + TensorFlow,1
+Python SQL,1,Business Analyst,0,65,Frequency,Excel,14
+Python SQL,1,Business Analyst,0,65,Coverage,Excel,14
+Python SQL,1,Business Analyst,0,65,Graph,Excel,14
+Python SQL,1,Business Analyst,1,66,Frequency,Excel,16
+Python SQL,1,Business Analyst,1,66,Coverage,Excel,16
+Python SQL,1,Business Analyst,1,66,Graph,Excel,16
+Python SQL,1,Business Analyst,2,51,Frequency,Excel,8
+Python SQL,1,Business Analyst,2,51,Coverage,Excel,8
+Python SQL,1,Business Analyst,2,51,Graph,Excel,8
+Python SQL,1,Business Analyst,3,70,Frequency,Excel,15
+Python SQL,1,Business Analyst,3,70,Coverage,Excel,15
+Python SQL,1,Business Analyst,3,70,Graph,Excel,15
+Python SQL,1,Business Analyst,4,69,Frequency,Excel,20
+Python SQL,1,Business Analyst,4,69,Coverage,Excel,20
+Python SQL,1,Business Analyst,4,69,Graph,Tableau,0
+Python SQL,1,Business Intelligence Analyst,0,6,Frequency,Power BI,0
+Python SQL,1,Business Intelligence Analyst,0,6,Coverage,Power BI,0
+Python SQL,1,Business Intelligence Analyst,0,6,Graph,Power BI,0
+Python SQL,1,Business Intelligence Analyst,1,7,Frequency,Tableau,0
+Python SQL,1,Business Intelligence Analyst,1,7,Coverage,Power BI,0
+Python SQL,1,Business Intelligence Analyst,1,7,Graph,Power BI,0
+Python SQL,1,Business Intelligence Analyst,2,5,Frequency,Tableau,1
+Python SQL,1,Business Intelligence Analyst,2,5,Coverage,Excel,0
+Python SQL,1,Business Intelligence Analyst,2,5,Graph,Power BI,1
+Python SQL,1,Business Intelligence Analyst,3,5,Frequency,Tableau,0
+Python SQL,1,Business Intelligence Analyst,3,5,Coverage,Power BI,0
+Python SQL,1,Business Intelligence Analyst,3,5,Graph,Tableau,0
+Python SQL,1,Business Intelligence Analyst,4,5,Frequency,Tableau,0
+Python SQL,1,Business Intelligence Analyst,4,5,Coverage,Excel,0
+Python SQL,1,Business Intelligence Analyst,4,5,Graph,Power BI,1
+Python SQL,1,Data Analyst,0,53,Frequency,Excel,13
+Python SQL,1,Data Analyst,0,53,Coverage,Excel,13
+Python SQL,1,Data Analyst,0,53,Graph,Tableau,4
+Python SQL,1,Data Analyst,1,65,Frequency,Excel,17
+Python SQL,1,Data Analyst,1,65,Coverage,Excel,17
+Python SQL,1,Data Analyst,1,65,Graph,Tableau,0
+Python SQL,1,Data Analyst,2,49,Frequency,Excel,13
+Python SQL,1,Data Analyst,2,49,Coverage,Excel,13
+Python SQL,1,Data Analyst,2,49,Graph,Tableau,4
+Python SQL,1,Data Analyst,3,55,Frequency,Excel,6
+Python SQL,1,Data Analyst,3,55,Coverage,Excel,6
+Python SQL,1,Data Analyst,3,55,Graph,Tableau,2
+Python SQL,1,Data Analyst,4,67,Frequency,Excel,13
+Python SQL,1,Data Analyst,4,67,Coverage,Excel,13
+Python SQL,1,Data Analyst,4,67,Graph,Tableau,4
+Python SQL,1,Data Engineer,0,55,Frequency,AWS,1
+Python SQL,1,Data Engineer,0,55,Coverage,AWS,1
+Python SQL,1,Data Engineer,0,55,Graph,AWS,1
+Python SQL,1,Data Engineer,1,64,Frequency,AWS,5
+Python SQL,1,Data Engineer,1,64,Coverage,Azure,2
+Python SQL,1,Data Engineer,1,64,Graph,Spark,1
+Python SQL,1,Data Engineer,2,74,Frequency,AWS,2
+Python SQL,1,Data Engineer,2,74,Coverage,AWS,2
+Python SQL,1,Data Engineer,2,74,Graph,AWS,2
+Python SQL,1,Data Engineer,3,52,Frequency,AWS,0
+Python SQL,1,Data Engineer,3,52,Coverage,AWS,0
+Python SQL,1,Data Engineer,3,52,Graph,AWS,0
+Python SQL,1,Data Engineer,4,76,Frequency,AWS,1
+Python SQL,1,Data Engineer,4,76,Coverage,AWS,1
+Python SQL,1,Data Engineer,4,76,Graph,AWS,1
+Python SQL,1,Data Scientist,0,40,Frequency,Spark,1
+Python SQL,1,Data Scientist,0,40,Coverage,Spark,1
+Python SQL,1,Data Scientist,0,40,Graph,Tableau,0
+Python SQL,1,Data Scientist,1,34,Frequency,Spark,1
+Python SQL,1,Data Scientist,1,34,Coverage,Spark,1
+Python SQL,1,Data Scientist,1,34,Graph,Tableau,0
+Python SQL,1,Data Scientist,2,34,Frequency,Spark,0
+Python SQL,1,Data Scientist,2,34,Coverage,Spark,0
+Python SQL,1,Data Scientist,2,34,Graph,Spark,0
+Python SQL,1,Data Scientist,3,42,Frequency,Spark,0
+Python SQL,1,Data Scientist,3,42,Coverage,Spark,0
+Python SQL,1,Data Scientist,3,42,Graph,Tableau,1
+Python SQL,1,Data Scientist,4,51,Frequency,Tableau,0
+Python SQL,1,Data Scientist,4,51,Coverage,SAS,1
+Python SQL,1,Data Scientist,4,51,Graph,Tableau,0
+Python SQL,1,Financial Analyst,0,42,Frequency,Excel,23
+Python SQL,1,Financial Analyst,0,42,Coverage,Excel,23
+Python SQL,1,Financial Analyst,0,42,Graph,Excel,23
+Python SQL,1,Financial Analyst,1,66,Frequency,Excel,37
+Python SQL,1,Financial Analyst,1,66,Coverage,Excel,37
+Python SQL,1,Financial Analyst,1,66,Graph,Excel,37
+Python SQL,1,Financial Analyst,2,42,Frequency,Excel,21
+Python SQL,1,Financial Analyst,2,42,Coverage,Excel,21
+Python SQL,1,Financial Analyst,2,42,Graph,Excel,21
+Python SQL,1,Financial Analyst,3,60,Frequency,Excel,31
+Python SQL,1,Financial Analyst,3,60,Coverage,Excel,31
+Python SQL,1,Financial Analyst,3,60,Graph,Excel,31
+Python SQL,1,Financial Analyst,4,59,Frequency,Excel,39
+Python SQL,1,Financial Analyst,4,59,Coverage,Excel,39
+Python SQL,1,Financial Analyst,4,59,Graph,Excel,39
+Python SQL,1,Machine Learning Engineer,0,14,Frequency,TensorFlow,0
+Python SQL,1,Machine Learning Engineer,0,14,Coverage,TensorFlow,0
+Python SQL,1,Machine Learning Engineer,0,14,Graph,PyTorch,1
+Python SQL,1,Machine Learning Engineer,1,18,Frequency,PyTorch,1
+Python SQL,1,Machine Learning Engineer,1,18,Coverage,PyTorch,1
+Python SQL,1,Machine Learning Engineer,1,18,Graph,Spark,0
+Python SQL,1,Machine Learning Engineer,2,11,Frequency,TensorFlow,0
+Python SQL,1,Machine Learning Engineer,2,11,Coverage,TensorFlow,0
+Python SQL,1,Machine Learning Engineer,2,11,Graph,PyTorch,2
+Python SQL,1,Machine Learning Engineer,3,14,Frequency,PyTorch,0
+Python SQL,1,Machine Learning Engineer,3,14,Coverage,PyTorch,0
+Python SQL,1,Machine Learning Engineer,3,14,Graph,Java,0
+Python SQL,1,Machine Learning Engineer,4,14,Frequency,PyTorch,0
+Python SQL,1,Machine Learning Engineer,4,14,Coverage,PyTorch,0
+Python SQL,1,Machine Learning Engineer,4,14,Graph,PyTorch,0
+Python SQL,2,Business Analyst,0,65,Frequency,Excel + Jira,26
+Python SQL,2,Business Analyst,0,65,Coverage,Excel + Jira,26
+Python SQL,2,Business Analyst,0,65,Graph,BigQuery + Looker,0
+Python SQL,2,Business Analyst,1,66,Frequency,Excel + Jira,25
+Python SQL,2,Business Analyst,1,66,Coverage,Excel + Jira,25
+Python SQL,2,Business Analyst,1,66,Graph,Excel + Power BI,22
+Python SQL,2,Business Analyst,2,51,Frequency,Excel + Jira,24
+Python SQL,2,Business Analyst,2,51,Coverage,Excel + Jira,24
+Python SQL,2,Business Analyst,2,51,Graph,Power BI + Tableau,1
+Python SQL,2,Business Analyst,3,70,Frequency,Excel + Jira,29
+Python SQL,2,Business Analyst,3,70,Coverage,Excel + Jira,29
+Python SQL,2,Business Analyst,3,70,Graph,Power BI + Tableau,3
+Python SQL,2,Business Analyst,4,69,Frequency,Excel + Jira,32
+Python SQL,2,Business Analyst,4,69,Coverage,Excel + Jira,32
+Python SQL,2,Business Analyst,4,69,Graph,Power BI + Tableau,0
+Python SQL,2,Business Intelligence Analyst,0,6,Frequency,Power BI + Tableau,0
+Python SQL,2,Business Intelligence Analyst,0,6,Coverage,Power BI + Tableau,0
+Python SQL,2,Business Intelligence Analyst,0,6,Graph,Power BI + Tableau,0
+Python SQL,2,Business Intelligence Analyst,1,7,Frequency,Tableau + Power BI,1
+Python SQL,2,Business Intelligence Analyst,1,7,Coverage,Tableau + Power BI,1
+Python SQL,2,Business Intelligence Analyst,1,7,Graph,Tableau + Power BI,1
+Python SQL,2,Business Intelligence Analyst,2,5,Frequency,Tableau + Excel,1
+Python SQL,2,Business Intelligence Analyst,2,5,Coverage,Tableau + Excel,1
+Python SQL,2,Business Intelligence Analyst,2,5,Graph,Tableau + Power BI,2
+Python SQL,2,Business Intelligence Analyst,3,5,Frequency,Tableau + Power BI,0
+Python SQL,2,Business Intelligence Analyst,3,5,Coverage,Tableau + Power BI,0
+Python SQL,2,Business Intelligence Analyst,3,5,Graph,Tableau + Power BI,0
+Python SQL,2,Business Intelligence Analyst,4,5,Frequency,Tableau + Excel,0
+Python SQL,2,Business Intelligence Analyst,4,5,Coverage,Tableau + Excel,0
+Python SQL,2,Business Intelligence Analyst,4,5,Graph,Tableau + Power BI,2
+Python SQL,2,Data Analyst,0,53,Frequency,Excel + Power BI,17
+Python SQL,2,Data Analyst,0,53,Coverage,Excel + Tableau,19
+Python SQL,2,Data Analyst,0,53,Graph,Power BI + Tableau,5
+Python SQL,2,Data Analyst,1,65,Frequency,Excel + Tableau,19
+Python SQL,2,Data Analyst,1,65,Coverage,Excel + Tableau,19
+Python SQL,2,Data Analyst,1,65,Graph,Tableau + Power BI,6
+Python SQL,2,Data Analyst,2,49,Frequency,Excel + Tableau,17
+Python SQL,2,Data Analyst,2,49,Coverage,Excel + Tableau,17
+Python SQL,2,Data Analyst,2,49,Graph,Tableau + Power BI,8
+Python SQL,2,Data Analyst,3,55,Frequency,Excel + Tableau,10
+Python SQL,2,Data Analyst,3,55,Coverage,Excel + Tableau,10
+Python SQL,2,Data Analyst,3,55,Graph,Tableau + Power BI,4
+Python SQL,2,Data Analyst,4,67,Frequency,Excel + Tableau,21
+Python SQL,2,Data Analyst,4,67,Coverage,Excel + Tableau,21
+Python SQL,2,Data Analyst,4,67,Graph,Tableau + Power BI,8
+Python SQL,2,Data Engineer,0,55,Frequency,AWS + Azure,2
+Python SQL,2,Data Engineer,0,55,Coverage,AWS + Azure,2
+Python SQL,2,Data Engineer,0,55,Graph,AWS + Spark,2
+Python SQL,2,Data Engineer,1,64,Frequency,AWS + Spark,6
+Python SQL,2,Data Engineer,1,64,Coverage,AWS + Azure,7
+Python SQL,2,Data Engineer,1,64,Graph,AWS + Spark,6
+Python SQL,2,Data Engineer,2,74,Frequency,AWS + Spark,2
+Python SQL,2,Data Engineer,2,74,Coverage,AWS + Azure,5
+Python SQL,2,Data Engineer,2,74,Graph,AWS + Spark,2
+Python SQL,2,Data Engineer,3,52,Frequency,AWS + Azure,0
+Python SQL,2,Data Engineer,3,52,Coverage,AWS + Azure,0
+Python SQL,2,Data Engineer,3,52,Graph,AWS + Spark,2
+Python SQL,2,Data Engineer,4,76,Frequency,AWS + Spark,3
+Python SQL,2,Data Engineer,4,76,Coverage,AWS + Azure,5
+Python SQL,2,Data Engineer,4,76,Graph,AWS + Spark,3
+Python SQL,2,Data Scientist,0,40,Frequency,Spark + AWS,2
+Python SQL,2,Data Scientist,0,40,Coverage,Spark + SAS,1
+Python SQL,2,Data Scientist,0,40,Graph,Tableau + Power BI,2
+Python SQL,2,Data Scientist,1,34,Frequency,Spark + AWS,2
+Python SQL,2,Data Scientist,1,34,Coverage,Spark + SAS,2
+Python SQL,2,Data Scientist,1,34,Graph,Tableau + Power BI,0
+Python SQL,2,Data Scientist,2,34,Frequency,Spark + AWS,0
+Python SQL,2,Data Scientist,2,34,Coverage,Spark + AWS,0
+Python SQL,2,Data Scientist,2,34,Graph,Tableau + Power BI,3
+Python SQL,2,Data Scientist,3,42,Frequency,Spark + AWS,0
+Python SQL,2,Data Scientist,3,42,Coverage,Spark + AWS,0
+Python SQL,2,Data Scientist,3,42,Graph,Tableau + Power BI,2
+Python SQL,2,Data Scientist,4,51,Frequency,Tableau + Spark,4
+Python SQL,2,Data Scientist,4,51,Coverage,Tableau + SAS,1
+Python SQL,2,Data Scientist,4,51,Graph,Tableau + Power BI,1
+Python SQL,2,Financial Analyst,0,42,Frequency,Excel + SAP,33
+Python SQL,2,Financial Analyst,0,42,Coverage,Excel + SAP,33
+Python SQL,2,Financial Analyst,0,42,Graph,Excel + Power BI,26
+Python SQL,2,Financial Analyst,1,66,Frequency,Excel + SAP,48
+Python SQL,2,Financial Analyst,1,66,Coverage,Excel + SAP,48
+Python SQL,2,Financial Analyst,1,66,Graph,Excel + Tableau,37
+Python SQL,2,Financial Analyst,2,42,Frequency,Excel + SAP,28
+Python SQL,2,Financial Analyst,2,42,Coverage,Excel + SAP,28
+Python SQL,2,Financial Analyst,2,42,Graph,Excel + Power BI,24
+Python SQL,2,Financial Analyst,3,60,Frequency,Excel + SAP,43
+Python SQL,2,Financial Analyst,3,60,Coverage,Excel + SAP,43
+Python SQL,2,Financial Analyst,3,60,Graph,Excel + Tableau,32
+Python SQL,2,Financial Analyst,4,59,Frequency,Excel + SAP,44
+Python SQL,2,Financial Analyst,4,59,Coverage,Excel + SAP,44
+Python SQL,2,Financial Analyst,4,59,Graph,Excel + Power BI,44
+Python SQL,2,Machine Learning Engineer,0,14,Frequency,TensorFlow + PyTorch,1
+Python SQL,2,Machine Learning Engineer,0,14,Coverage,TensorFlow + PyTorch,1
+Python SQL,2,Machine Learning Engineer,0,14,Graph,TensorFlow + PyTorch,1
+Python SQL,2,Machine Learning Engineer,1,18,Frequency,PyTorch + TensorFlow,3
+Python SQL,2,Machine Learning Engineer,1,18,Coverage,PyTorch + TensorFlow,3
+Python SQL,2,Machine Learning Engineer,1,18,Graph,Java + Scala,1
+Python SQL,2,Machine Learning Engineer,2,11,Frequency,TensorFlow + PyTorch,3
+Python SQL,2,Machine Learning Engineer,2,11,Coverage,TensorFlow + PyTorch,3
+Python SQL,2,Machine Learning Engineer,2,11,Graph,TensorFlow + PyTorch,3
+Python SQL,2,Machine Learning Engineer,3,14,Frequency,PyTorch + TensorFlow,0
+Python SQL,2,Machine Learning Engineer,3,14,Coverage,PyTorch + TensorFlow,0
+Python SQL,2,Machine Learning Engineer,3,14,Graph,PyTorch + TensorFlow,0
+Python SQL,2,Machine Learning Engineer,4,14,Frequency,PyTorch + TensorFlow,1
+Python SQL,2,Machine Learning Engineer,4,14,Coverage,PyTorch + TensorFlow,1
+Python SQL,2,Machine Learning Engineer,4,14,Graph,PyTorch + TensorFlow,1
+Python SQL,3,Business Analyst,0,65,Frequency,Excel + Jira + Power BI,28
+Python SQL,3,Business Analyst,0,65,Coverage,Excel + Jira + Salesforce,29
+Python SQL,3,Business Analyst,0,65,Graph,Excel + Power BI + Tableau,22
+Python SQL,3,Business Analyst,1,66,Frequency,Excel + Jira + Power BI,31
+Python SQL,3,Business Analyst,1,66,Coverage,Excel + Jira + Salesforce,29
+Python SQL,3,Business Analyst,1,66,Graph,Excel + Power BI + Tableau,26
+Python SQL,3,Business Analyst,2,51,Frequency,Excel + Jira + Power BI,27
+Python SQL,3,Business Analyst,2,51,Coverage,Excel + Jira + SAP,24
+Python SQL,3,Business Analyst,2,51,Graph,Excel + Power BI + Tableau,13
+Python SQL,3,Business Analyst,3,70,Frequency,Excel + Jira + Power BI,32
+Python SQL,3,Business Analyst,3,70,Coverage,Excel + Jira + Salesforce,34
+Python SQL,3,Business Analyst,3,70,Graph,Excel + Power BI + Tableau,19
+Python SQL,3,Business Analyst,4,69,Frequency,Excel + Jira + Power BI,34
+Python SQL,3,Business Analyst,4,69,Coverage,Excel + Jira + Salesforce,37
+Python SQL,3,Business Analyst,4,69,Graph,Excel + Power BI + Tableau,21
+Python SQL,3,Business Intelligence Analyst,0,6,Frequency,Power BI + Tableau + Excel,1
+Python SQL,3,Business Intelligence Analyst,0,6,Coverage,Power BI + Tableau + Excel,1
+Python SQL,3,Business Intelligence Analyst,0,6,Graph,Power BI + Tableau + Databricks,0
+Python SQL,3,Business Intelligence Analyst,1,7,Frequency,Tableau + Power BI + Excel,4
+Python SQL,3,Business Intelligence Analyst,1,7,Coverage,Tableau + Power BI + Excel,4
+Python SQL,3,Business Intelligence Analyst,1,7,Graph,Tableau + Power BI + Excel,4
+Python SQL,3,Business Intelligence Analyst,2,5,Frequency,Tableau + Excel + Power BI,2
+Python SQL,3,Business Intelligence Analyst,2,5,Coverage,Tableau + Excel + Power BI,2
+Python SQL,3,Business Intelligence Analyst,2,5,Graph,AWS + MATLAB + Redshift,0
+Python SQL,3,Business Intelligence Analyst,3,5,Frequency,Tableau + Power BI + Excel,2
+Python SQL,3,Business Intelligence Analyst,3,5,Coverage,Tableau + Power BI + Excel,2
+Python SQL,3,Business Intelligence Analyst,3,5,Graph,Tableau + Power BI + Databricks,0
+Python SQL,3,Business Intelligence Analyst,4,5,Frequency,Tableau + Excel + Power BI,2
+Python SQL,3,Business Intelligence Analyst,4,5,Coverage,Tableau + Excel + Power BI,2
+Python SQL,3,Business Intelligence Analyst,4,5,Graph,Tableau + Power BI + Databricks,2
+Python SQL,3,Data Analyst,0,53,Frequency,Excel + Power BI + Tableau,24
+Python SQL,3,Data Analyst,0,53,Coverage,Excel + Power BI + Tableau,24
+Python SQL,3,Data Analyst,0,53,Graph,Excel + Power BI + Tableau,24
+Python SQL,3,Data Analyst,1,65,Frequency,Excel + Tableau + Power BI,29
+Python SQL,3,Data Analyst,1,65,Coverage,Excel + Tableau + Power BI,29
+Python SQL,3,Data Analyst,1,65,Graph,Excel + Tableau + Power BI,29
+Python SQL,3,Data Analyst,2,49,Frequency,Excel + Tableau + Power BI,25
+Python SQL,3,Data Analyst,2,49,Coverage,Excel + Tableau + Power BI,25
+Python SQL,3,Data Analyst,2,49,Graph,Excel + Tableau + Power BI,25
+Python SQL,3,Data Analyst,3,55,Frequency,Excel + Tableau + Power BI,13
+Python SQL,3,Data Analyst,3,55,Coverage,Excel + Tableau + Power BI,13
+Python SQL,3,Data Analyst,3,55,Graph,Excel + Tableau + Power BI,13
+Python SQL,3,Data Analyst,4,67,Frequency,Excel + Tableau + Power BI,29
+Python SQL,3,Data Analyst,4,67,Coverage,Excel + Tableau + Power BI,29
+Python SQL,3,Data Analyst,4,67,Graph,Excel + Tableau + Power BI,29
+Python SQL,3,Data Engineer,0,55,Frequency,AWS + Azure + Spark,4
+Python SQL,3,Data Engineer,0,55,Coverage,AWS + Azure + Power BI,2
+Python SQL,3,Data Engineer,0,55,Graph,AWS + Azure + Spark,4
+Python SQL,3,Data Engineer,1,64,Frequency,AWS + Spark + Azure,8
+Python SQL,3,Data Engineer,1,64,Coverage,AWS + Spark + Azure,8
+Python SQL,3,Data Engineer,1,64,Graph,AWS + Spark + Azure,8
+Python SQL,3,Data Engineer,2,74,Frequency,AWS + Spark + Azure,7
+Python SQL,3,Data Engineer,2,74,Coverage,AWS + Spark + Azure,7
+Python SQL,3,Data Engineer,2,74,Graph,AWS + Spark + Scala,3
+Python SQL,3,Data Engineer,3,52,Frequency,AWS + Azure + Spark,2
+Python SQL,3,Data Engineer,3,52,Coverage,AWS + Azure + Spark,2
+Python SQL,3,Data Engineer,3,52,Graph,AWS + Azure + Spark,2
+Python SQL,3,Data Engineer,4,76,Frequency,AWS + Spark + Azure,9
+Python SQL,3,Data Engineer,4,76,Coverage,AWS + Azure + Power BI,7
+Python SQL,3,Data Engineer,4,76,Graph,AWS + Spark + Azure,9
+Python SQL,3,Data Scientist,0,40,Frequency,Spark + AWS + Tableau,2
+Python SQL,3,Data Scientist,0,40,Coverage,Tableau + SAS + Excel,0
+Python SQL,3,Data Scientist,0,40,Graph,AWS + GCP + Azure,3
+Python SQL,3,Data Scientist,1,34,Frequency,Spark + AWS + Tableau,2
+Python SQL,3,Data Scientist,1,34,Coverage,Tableau + SAS + Power BI,2
+Python SQL,3,Data Scientist,1,34,Graph,AWS + GCP + Azure,5
+Python SQL,3,Data Scientist,2,34,Frequency,Spark + AWS + PyTorch,0
+Python SQL,3,Data Scientist,2,34,Coverage,Spark + AWS + SAS,1
+Python SQL,3,Data Scientist,2,34,Graph,AWS + GCP + Azure,1
+Python SQL,3,Data Scientist,3,42,Frequency,Spark + AWS + Tableau,1
+Python SQL,3,Data Scientist,3,42,Coverage,Spark + AWS + GCP,0
+Python SQL,3,Data Scientist,3,42,Graph,AWS + GCP + Azure,3
+Python SQL,3,Data Scientist,4,51,Frequency,Tableau + Spark + AWS,6
+Python SQL,3,Data Scientist,4,51,Coverage,Tableau + SAS + Power BI,2
+Python SQL,3,Data Scientist,4,51,Graph,Spark + PyTorch + TensorFlow,4
+Python SQL,3,Financial Analyst,0,42,Frequency,Excel + SAP + Power BI,37
+Python SQL,3,Financial Analyst,0,42,Coverage,Excel + SAP + Power BI,37
+Python SQL,3,Financial Analyst,0,42,Graph,Excel + Power BI + Tableau,28
+Python SQL,3,Financial Analyst,1,66,Frequency,Excel + SAP + Power BI,58
+Python SQL,3,Financial Analyst,1,66,Coverage,Excel + SAP + Power BI,58
+Python SQL,3,Financial Analyst,1,66,Graph,Excel + Power BI + Tableau,46
+Python SQL,3,Financial Analyst,2,42,Frequency,Excel + SAP + Power BI,32
+Python SQL,3,Financial Analyst,2,42,Coverage,Excel + SAP + Power BI,32
+Python SQL,3,Financial Analyst,2,42,Graph,Excel + Power BI + Tableau,29
+Python SQL,3,Financial Analyst,3,60,Frequency,Excel + SAP + Power BI,53
+Python SQL,3,Financial Analyst,3,60,Coverage,Excel + SAP + Power BI,53
+Python SQL,3,Financial Analyst,3,60,Graph,Excel + Power BI + Tableau,40
+Python SQL,3,Financial Analyst,4,59,Frequency,Excel + SAP + Power BI,52
+Python SQL,3,Financial Analyst,4,59,Coverage,Excel + SAP + Power BI,52
+Python SQL,3,Financial Analyst,4,59,Graph,Excel + Power BI + Tableau,47
+Python SQL,3,Machine Learning Engineer,0,14,Frequency,TensorFlow + PyTorch + Java,1
+Python SQL,3,Machine Learning Engineer,0,14,Coverage,TensorFlow + PyTorch + Java,1
+Python SQL,3,Machine Learning Engineer,0,14,Graph,TensorFlow + PyTorch + Spark,1
+Python SQL,3,Machine Learning Engineer,1,18,Frequency,PyTorch + TensorFlow + Azure,3
+Python SQL,3,Machine Learning Engineer,1,18,Coverage,PyTorch + TensorFlow + Java,4
+Python SQL,3,Machine Learning Engineer,1,18,Graph,Java + Scala + Spark,1
+Python SQL,3,Machine Learning Engineer,2,11,Frequency,TensorFlow + PyTorch + Java,3
+Python SQL,3,Machine Learning Engineer,2,11,Coverage,TensorFlow + PyTorch + Java,3
+Python SQL,3,Machine Learning Engineer,2,11,Graph,TensorFlow + PyTorch + Spark,3
+Python SQL,3,Machine Learning Engineer,3,14,Frequency,PyTorch + TensorFlow + AWS,2
+Python SQL,3,Machine Learning Engineer,3,14,Coverage,PyTorch + TensorFlow + Java,1
+Python SQL,3,Machine Learning Engineer,3,14,Graph,PyTorch + TensorFlow + Spark,1
+Python SQL,3,Machine Learning Engineer,4,14,Frequency,PyTorch + TensorFlow + AWS,1
+Python SQL,3,Machine Learning Engineer,4,14,Coverage,PyTorch + TensorFlow + AWS,1
+Python SQL,3,Machine Learning Engineer,4,14,Graph,PyTorch + TensorFlow + Spark,1
+Excel,1,Business Analyst,0,65,Frequency,SQL,11
+Excel,1,Business Analyst,0,65,Coverage,SQL,11
+Excel,1,Business Analyst,0,65,Graph,SQL,11
+Excel,1,Business Analyst,1,66,Frequency,SQL,10
+Excel,1,Business Analyst,1,66,Coverage,SQL,10
+Excel,1,Business Analyst,1,66,Graph,SQL,10
+Excel,1,Business Analyst,2,51,Frequency,SQL,3
+Excel,1,Business Analyst,2,51,Coverage,SQL,3
+Excel,1,Business Analyst,2,51,Graph,SQL,3
+Excel,1,Business Analyst,3,70,Frequency,SQL,16
+Excel,1,Business Analyst,3,70,Coverage,SQL,16
+Excel,1,Business Analyst,3,70,Graph,SQL,16
+Excel,1,Business Analyst,4,69,Frequency,SQL,16
+Excel,1,Business Analyst,4,69,Coverage,Jira,7
+Excel,1,Business Analyst,4,69,Graph,SQL,16
+Excel,1,Business Intelligence Analyst,0,6,Frequency,SQL,1
+Excel,1,Business Intelligence Analyst,0,6,Coverage,SQL,1
+Excel,1,Business Intelligence Analyst,0,6,Graph,SQL,1
+Excel,1,Business Intelligence Analyst,1,7,Frequency,SQL,1
+Excel,1,Business Intelligence Analyst,1,7,Coverage,SQL,1
+Excel,1,Business Intelligence Analyst,1,7,Graph,SQL,1
+Excel,1,Business Intelligence Analyst,2,5,Frequency,SQL,0
+Excel,1,Business Intelligence Analyst,2,5,Coverage,SQL,0
+Excel,1,Business Intelligence Analyst,2,5,Graph,SQL,0
+Excel,1,Business Intelligence Analyst,3,5,Frequency,SQL,1
+Excel,1,Business Intelligence Analyst,3,5,Coverage,SQL,1
+Excel,1,Business Intelligence Analyst,3,5,Graph,Tableau,0
+Excel,1,Business Intelligence Analyst,4,5,Frequency,SQL,0
+Excel,1,Business Intelligence Analyst,4,5,Coverage,SQL,0
+Excel,1,Business Intelligence Analyst,4,5,Graph,SQL,0
+Excel,1,Data Analyst,0,53,Frequency,SQL,11
+Excel,1,Data Analyst,0,53,Coverage,SQL,11
+Excel,1,Data Analyst,0,53,Graph,SQL,11
+Excel,1,Data Analyst,1,65,Frequency,SQL,9
+Excel,1,Data Analyst,1,65,Coverage,SQL,9
+Excel,1,Data Analyst,1,65,Graph,SQL,9
+Excel,1,Data Analyst,2,49,Frequency,SQL,7
+Excel,1,Data Analyst,2,49,Coverage,SQL,7
+Excel,1,Data Analyst,2,49,Graph,SQL,7
+Excel,1,Data Analyst,3,55,Frequency,SQL,7
+Excel,1,Data Analyst,3,55,Coverage,SQL,7
+Excel,1,Data Analyst,3,55,Graph,SQL,7
+Excel,1,Data Analyst,4,67,Frequency,SQL,14
+Excel,1,Data Analyst,4,67,Coverage,SQL,14
+Excel,1,Data Analyst,4,67,Graph,SQL,14
+Excel,1,Data Engineer,0,55,Frequency,SQL,0
+Excel,1,Data Engineer,0,55,Coverage,Python,2
+Excel,1,Data Engineer,0,55,Graph,Airflow,0
+Excel,1,Data Engineer,1,64,Frequency,Python,2
+Excel,1,Data Engineer,1,64,Coverage,Python,2
+Excel,1,Data Engineer,1,64,Graph,Python,2
+Excel,1,Data Engineer,2,74,Frequency,Python,0
+Excel,1,Data Engineer,2,74,Coverage,Python,0
+Excel,1,Data Engineer,2,74,Graph,Docker,0
+Excel,1,Data Engineer,3,52,Frequency,SQL,0
+Excel,1,Data Engineer,3,52,Coverage,Python,0
+Excel,1,Data Engineer,3,52,Graph,SQL,0
+Excel,1,Data Engineer,4,76,Frequency,SQL,1
+Excel,1,Data Engineer,4,76,Coverage,Python,2
+Excel,1,Data Engineer,4,76,Graph,SQL,1
+Excel,1,Data Scientist,0,40,Frequency,Python,4
+Excel,1,Data Scientist,0,40,Coverage,Python,4
+Excel,1,Data Scientist,0,40,Graph,SAS,0
+Excel,1,Data Scientist,1,34,Frequency,Python,5
+Excel,1,Data Scientist,1,34,Coverage,Python,5
+Excel,1,Data Scientist,1,34,Graph,SAS,0
+Excel,1,Data Scientist,2,34,Frequency,Python,4
+Excel,1,Data Scientist,2,34,Coverage,Python,4
+Excel,1,Data Scientist,2,34,Graph,SAS,1
+Excel,1,Data Scientist,3,42,Frequency,Python,2
+Excel,1,Data Scientist,3,42,Coverage,Python,2
+Excel,1,Data Scientist,3,42,Graph,SAS,0
+Excel,1,Data Scientist,4,51,Frequency,Python,1
+Excel,1,Data Scientist,4,51,Coverage,Python,1
+Excel,1,Data Scientist,4,51,Graph,Alteryx,0
+Excel,1,Financial Analyst,0,42,Frequency,SAP,9
+Excel,1,Financial Analyst,0,42,Coverage,SAP,9
+Excel,1,Financial Analyst,0,42,Graph,Power BI,3
+Excel,1,Financial Analyst,1,66,Frequency,SAP,11
+Excel,1,Financial Analyst,1,66,Coverage,SAP,11
+Excel,1,Financial Analyst,1,66,Graph,Power BI,6
+Excel,1,Financial Analyst,2,42,Frequency,SAP,6
+Excel,1,Financial Analyst,2,42,Coverage,SAP,6
+Excel,1,Financial Analyst,2,42,Graph,Power BI,3
+Excel,1,Financial Analyst,3,60,Frequency,SAP,12
+Excel,1,Financial Analyst,3,60,Coverage,SAP,12
+Excel,1,Financial Analyst,3,60,Graph,Power BI,5
+Excel,1,Financial Analyst,4,59,Frequency,SAP,5
+Excel,1,Financial Analyst,4,59,Coverage,SAP,5
+Excel,1,Financial Analyst,4,59,Graph,Power BI,3
+Excel,1,Machine Learning Engineer,0,14,Frequency,Python,4
+Excel,1,Machine Learning Engineer,0,14,Coverage,Python,4
+Excel,1,Machine Learning Engineer,0,14,Graph,Python,4
+Excel,1,Machine Learning Engineer,1,18,Frequency,Python,1
+Excel,1,Machine Learning Engineer,1,18,Coverage,Python,1
+Excel,1,Machine Learning Engineer,1,18,Graph,Python,1
+Excel,1,Machine Learning Engineer,2,11,Frequency,Python,3
+Excel,1,Machine Learning Engineer,2,11,Coverage,Python,3
+Excel,1,Machine Learning Engineer,2,11,Graph,Python,3
+Excel,1,Machine Learning Engineer,3,14,Frequency,Python,2
+Excel,1,Machine Learning Engineer,3,14,Coverage,Python,2
+Excel,1,Machine Learning Engineer,3,14,Graph,Python,2
+Excel,1,Machine Learning Engineer,4,14,Frequency,Python,0
+Excel,1,Machine Learning Engineer,4,14,Coverage,Python,0
+Excel,1,Machine Learning Engineer,4,14,Graph,Python,0
+Excel,2,Business Analyst,0,65,Frequency,SQL + Jira,23
+Excel,2,Business Analyst,0,65,Coverage,SQL + Jira,23
+Excel,2,Business Analyst,0,65,Graph,SQL + Power BI,13
+Excel,2,Business Analyst,1,66,Frequency,SQL + Jira,19
+Excel,2,Business Analyst,1,66,Coverage,SQL + Jira,19
+Excel,2,Business Analyst,1,66,Graph,SQL + Power BI,16
+Excel,2,Business Analyst,2,51,Frequency,SQL + Jira,19
+Excel,2,Business Analyst,2,51,Coverage,SQL + Jira,19
+Excel,2,Business Analyst,2,51,Graph,SQL + Power BI,6
+Excel,2,Business Analyst,3,70,Frequency,SQL + Jira,29
+Excel,2,Business Analyst,3,70,Coverage,SQL + Jira,29
+Excel,2,Business Analyst,3,70,Graph,SQL + Power BI,19
+Excel,2,Business Analyst,4,69,Frequency,SQL + Jira,27
+Excel,2,Business Analyst,4,69,Coverage,SQL + Jira,27
+Excel,2,Business Analyst,4,69,Graph,Power BI + Tableau,0
+Excel,2,Business Intelligence Analyst,0,6,Frequency,SQL + Power BI,1
+Excel,2,Business Intelligence Analyst,0,6,Coverage,SQL + Tableau,1
+Excel,2,Business Intelligence Analyst,0,6,Graph,SQL + Tableau,1
+Excel,2,Business Intelligence Analyst,1,7,Frequency,SQL + Tableau,2
+Excel,2,Business Intelligence Analyst,1,7,Coverage,SQL + Tableau,2
+Excel,2,Business Intelligence Analyst,1,7,Graph,SQL + Tableau,2
+Excel,2,Business Intelligence Analyst,2,5,Frequency,SQL + Tableau,1
+Excel,2,Business Intelligence Analyst,2,5,Coverage,SQL + Tableau,1
+Excel,2,Business Intelligence Analyst,2,5,Graph,SQL + Tableau,1
+Excel,2,Business Intelligence Analyst,3,5,Frequency,SQL + Tableau,1
+Excel,2,Business Intelligence Analyst,3,5,Coverage,SQL + Tableau,1
+Excel,2,Business Intelligence Analyst,3,5,Graph,SQL + Tableau,1
+Excel,2,Business Intelligence Analyst,4,5,Frequency,SQL + Tableau,0
+Excel,2,Business Intelligence Analyst,4,5,Coverage,SQL + Tableau,0
+Excel,2,Business Intelligence Analyst,4,5,Graph,SQL + Tableau,0
+Excel,2,Data Analyst,0,53,Frequency,SQL + Python,14
+Excel,2,Data Analyst,0,53,Coverage,SQL + Python,14
+Excel,2,Data Analyst,0,53,Graph,SQL + Power BI,14
+Excel,2,Data Analyst,1,65,Frequency,SQL + Python,16
+Excel,2,Data Analyst,1,65,Coverage,SQL + Python,16
+Excel,2,Data Analyst,1,65,Graph,SQL + Python,16
+Excel,2,Data Analyst,2,49,Frequency,SQL + Python,11
+Excel,2,Data Analyst,2,49,Coverage,SQL + Python,11
+Excel,2,Data Analyst,2,49,Graph,SQL + Python,11
+Excel,2,Data Analyst,3,55,Frequency,SQL + Python,8
+Excel,2,Data Analyst,3,55,Coverage,SQL + Python,8
+Excel,2,Data Analyst,3,55,Graph,SQL + Python,8
+Excel,2,Data Analyst,4,67,Frequency,SQL + Python,19
+Excel,2,Data Analyst,4,67,Coverage,SQL + Python,19
+Excel,2,Data Analyst,4,67,Graph,SQL + Tableau,18
+Excel,2,Data Engineer,0,55,Frequency,SQL + Python,5
+Excel,2,Data Engineer,0,55,Coverage,SQL + Python,5
+Excel,2,Data Engineer,0,55,Graph,SQL + Python,5
+Excel,2,Data Engineer,1,64,Frequency,Python + SQL,6
+Excel,2,Data Engineer,1,64,Coverage,Python + SQL,6
+Excel,2,Data Engineer,1,64,Graph,Python + SQL,6
+Excel,2,Data Engineer,2,74,Frequency,Python + SQL,3
+Excel,2,Data Engineer,2,74,Coverage,Python + SQL,3
+Excel,2,Data Engineer,2,74,Graph,Python + SQL,3
+Excel,2,Data Engineer,3,52,Frequency,SQL + Python,3
+Excel,2,Data Engineer,3,52,Coverage,SQL + Python,3
+Excel,2,Data Engineer,3,52,Graph,SQL + Python,3
+Excel,2,Data Engineer,4,76,Frequency,SQL + Python,4
+Excel,2,Data Engineer,4,76,Coverage,SQL + Python,4
+Excel,2,Data Engineer,4,76,Graph,SQL + Python,4
+Excel,2,Data Scientist,0,40,Frequency,Python + SQL,10
+Excel,2,Data Scientist,0,40,Coverage,Python + SQL,10
+Excel,2,Data Scientist,0,40,Graph,Python + SQL,10
+Excel,2,Data Scientist,1,34,Frequency,Python + SQL,14
+Excel,2,Data Scientist,1,34,Coverage,Python + SQL,14
+Excel,2,Data Scientist,1,34,Graph,Python + SQL,14
+Excel,2,Data Scientist,2,34,Frequency,Python + SQL,10
+Excel,2,Data Scientist,2,34,Coverage,Python + SQL,10
+Excel,2,Data Scientist,2,34,Graph,Python + SQL,10
+Excel,2,Data Scientist,3,42,Frequency,Python + SQL,8
+Excel,2,Data Scientist,3,42,Coverage,Python + SQL,8
+Excel,2,Data Scientist,3,42,Graph,Python + SQL,8
+Excel,2,Data Scientist,4,51,Frequency,Python + SQL,4
+Excel,2,Data Scientist,4,51,Coverage,Python + SQL,4
+Excel,2,Data Scientist,4,51,Graph,Python + SQL,4
+Excel,2,Financial Analyst,0,42,Frequency,SAP + Power BI,13
+Excel,2,Financial Analyst,0,42,Coverage,SAP + Power BI,13
+Excel,2,Financial Analyst,0,42,Graph,SAP + Power BI,13
+Excel,2,Financial Analyst,1,66,Frequency,SAP + Power BI,19
+Excel,2,Financial Analyst,1,66,Coverage,SAP + Power BI,19
+Excel,2,Financial Analyst,1,66,Graph,SAP + Power BI,19
+Excel,2,Financial Analyst,2,42,Frequency,SAP + Power BI,10
+Excel,2,Financial Analyst,2,42,Coverage,SAP + Power BI,10
+Excel,2,Financial Analyst,2,42,Graph,SAP + Power BI,10
+Excel,2,Financial Analyst,3,60,Frequency,SAP + Power BI,20
+Excel,2,Financial Analyst,3,60,Coverage,SAP + Power BI,20
+Excel,2,Financial Analyst,3,60,Graph,SAP + Power BI,20
+Excel,2,Financial Analyst,4,59,Frequency,SAP + Power BI,11
+Excel,2,Financial Analyst,4,59,Coverage,SAP + Power BI,11
+Excel,2,Financial Analyst,4,59,Graph,SAP + Power BI,11
+Excel,2,Machine Learning Engineer,0,14,Frequency,Python + TensorFlow,4
+Excel,2,Machine Learning Engineer,0,14,Coverage,Python + TensorFlow,4
+Excel,2,Machine Learning Engineer,0,14,Graph,Airflow + Redshift,0
+Excel,2,Machine Learning Engineer,1,18,Frequency,Python + PyTorch,2
+Excel,2,Machine Learning Engineer,1,18,Coverage,Python + PyTorch,2
+Excel,2,Machine Learning Engineer,1,18,Graph,Kubernetes + Docker,0
+Excel,2,Machine Learning Engineer,2,11,Frequency,Python + TensorFlow,3
+Excel,2,Machine Learning Engineer,2,11,Coverage,Python + TensorFlow,3
+Excel,2,Machine Learning Engineer,2,11,Graph,Kubernetes + Docker,0
+Excel,2,Machine Learning Engineer,3,14,Frequency,Python + PyTorch,2
+Excel,2,Machine Learning Engineer,3,14,Coverage,Python + PyTorch,2
+Excel,2,Machine Learning Engineer,3,14,Graph,Kubernetes + Docker,0
+Excel,2,Machine Learning Engineer,4,14,Frequency,Python + PyTorch,0
+Excel,2,Machine Learning Engineer,4,14,Coverage,Python + PyTorch,0
+Excel,2,Machine Learning Engineer,4,14,Graph,Kubernetes + Docker,0
+Excel,3,Business Analyst,0,65,Frequency,SQL + Jira + Power BI,25
+Excel,3,Business Analyst,0,65,Coverage,SQL + Jira + Salesforce,26
+Excel,3,Business Analyst,0,65,Graph,SQL + Power BI + Tableau,19
+Excel,3,Business Analyst,1,66,Frequency,SQL + Jira + Power BI,25
+Excel,3,Business Analyst,1,66,Coverage,SQL + Jira + Salesforce,23
+Excel,3,Business Analyst,1,66,Graph,SQL + Power BI + Tableau,19
+Excel,3,Business Analyst,2,51,Frequency,SQL + Jira + Power BI,22
+Excel,3,Business Analyst,2,51,Coverage,SQL + Jira + SAP,19
+Excel,3,Business Analyst,2,51,Graph,SQL + Power BI + Tableau,8
+Excel,3,Business Analyst,3,70,Frequency,SQL + Jira + Power BI,32
+Excel,3,Business Analyst,3,70,Coverage,SQL + Jira + Salesforce,34
+Excel,3,Business Analyst,3,70,Graph,SQL + Power BI + Tableau,20
+Excel,3,Business Analyst,4,69,Frequency,SQL + Jira + Power BI,28
+Excel,3,Business Analyst,4,69,Coverage,SQL + Jira + Salesforce,32
+Excel,3,Business Analyst,4,69,Graph,SQL + Power BI + Tableau,17
+Excel,3,Business Intelligence Analyst,0,6,Frequency,SQL + Power BI + Tableau,1
+Excel,3,Business Intelligence Analyst,0,6,Coverage,SQL + Power BI + Tableau,1
+Excel,3,Business Intelligence Analyst,0,6,Graph,SQL + Power BI + Tableau,1
+Excel,3,Business Intelligence Analyst,1,7,Frequency,SQL + Tableau + Power BI,3
+Excel,3,Business Intelligence Analyst,1,7,Coverage,SQL + Tableau + Power BI,3
+Excel,3,Business Intelligence Analyst,1,7,Graph,SQL + Tableau + Power BI,3
+Excel,3,Business Intelligence Analyst,2,5,Frequency,SQL + Tableau + Power BI,2
+Excel,3,Business Intelligence Analyst,2,5,Coverage,SQL + Tableau + Power BI,2
+Excel,3,Business Intelligence Analyst,2,5,Graph,SQL + Tableau + Power BI,2
+Excel,3,Business Intelligence Analyst,3,5,Frequency,SQL + Tableau + Power BI,2
+Excel,3,Business Intelligence Analyst,3,5,Coverage,SQL + Tableau + Power BI,2
+Excel,3,Business Intelligence Analyst,3,5,Graph,SQL + Tableau + SAS,1
+Excel,3,Business Intelligence Analyst,4,5,Frequency,SQL + Tableau + Power BI,0
+Excel,3,Business Intelligence Analyst,4,5,Coverage,SQL + Tableau + Power BI,0
+Excel,3,Business Intelligence Analyst,4,5,Graph,SQL + Tableau + Power BI,0
+Excel,3,Data Analyst,0,53,Frequency,SQL + Python + Power BI,18
+Excel,3,Data Analyst,0,53,Coverage,SQL + Python + Tableau,20
+Excel,3,Data Analyst,0,53,Graph,SQL + Power BI + Tableau,18
+Excel,3,Data Analyst,1,65,Frequency,SQL + Python + Tableau,18
+Excel,3,Data Analyst,1,65,Coverage,SQL + Python + Tableau,18
+Excel,3,Data Analyst,1,65,Graph,NumPy + Pandas + scikit-learn,0
+Excel,3,Data Analyst,2,49,Frequency,SQL + Python + Tableau,15
+Excel,3,Data Analyst,2,49,Coverage,SQL + Python + Tableau,15
+Excel,3,Data Analyst,2,49,Graph,NumPy + Pandas + scikit-learn,0
+Excel,3,Data Analyst,3,55,Frequency,SQL + Python + Tableau,12
+Excel,3,Data Analyst,3,55,Coverage,SQL + Python + Tableau,12
+Excel,3,Data Analyst,3,55,Graph,SQL + Python + Tableau,12
+Excel,3,Data Analyst,4,67,Frequency,SQL + Python + Tableau,27
+Excel,3,Data Analyst,4,67,Coverage,SQL + Python + Tableau,27
+Excel,3,Data Analyst,4,67,Graph,NumPy + Pandas + scikit-learn,0
+Excel,3,Data Engineer,0,55,Frequency,SQL + Python + AWS,6
+Excel,3,Data Engineer,0,55,Coverage,SQL + Python + AWS,6
+Excel,3,Data Engineer,0,55,Graph,SQL + Python + AWS,6
+Excel,3,Data Engineer,1,64,Frequency,Python + SQL + AWS,11
+Excel,3,Data Engineer,1,64,Coverage,Python + SQL + Azure,9
+Excel,3,Data Engineer,1,64,Graph,Python + SQL + AWS,11
+Excel,3,Data Engineer,2,74,Frequency,Python + SQL + AWS,5
+Excel,3,Data Engineer,2,74,Coverage,Python + SQL + AWS,5
+Excel,3,Data Engineer,2,74,Graph,Python + SQL + AWS,5
+Excel,3,Data Engineer,3,52,Frequency,SQL + Python + AWS,3
+Excel,3,Data Engineer,3,52,Coverage,SQL + Python + AWS,3
+Excel,3,Data Engineer,3,52,Graph,SQL + Python + Spark,5
+Excel,3,Data Engineer,4,76,Frequency,SQL + Python + AWS,5
+Excel,3,Data Engineer,4,76,Coverage,SQL + Python + AWS,5
+Excel,3,Data Engineer,4,76,Graph,SQL + Python + AWS,5
+Excel,3,Data Scientist,0,40,Frequency,Python + SQL + Spark,12
+Excel,3,Data Scientist,0,40,Coverage,Python + SQL + SAS,10
+Excel,3,Data Scientist,0,40,Graph,Python + SQL + Tableau,10
+Excel,3,Data Scientist,1,34,Frequency,Python + SQL + Spark,15
+Excel,3,Data Scientist,1,34,Coverage,Python + SQL + SAS,15
+Excel,3,Data Scientist,1,34,Graph,Python + SQL + Tableau,15
+Excel,3,Data Scientist,2,34,Frequency,Python + SQL + Spark,10
+Excel,3,Data Scientist,2,34,Coverage,Python + SQL + Spark,10
+Excel,3,Data Scientist,2,34,Graph,Python + SQL + Tableau,13
+Excel,3,Data Scientist,3,42,Frequency,Python + SQL + Spark,8
+Excel,3,Data Scientist,3,42,Coverage,Python + SQL + Spark,8
+Excel,3,Data Scientist,3,42,Graph,Python + SQL + SAS,10
+Excel,3,Data Scientist,4,51,Frequency,Python + SQL + Tableau,4
+Excel,3,Data Scientist,4,51,Coverage,Python + SQL + Tableau,4
+Excel,3,Data Scientist,4,51,Graph,Python + SQL + Tableau,4
+Excel,3,Financial Analyst,0,42,Frequency,SAP + Power BI + SQL,17
+Excel,3,Financial Analyst,0,42,Coverage,SAP + Power BI + SQL,17
+Excel,3,Financial Analyst,0,42,Graph,SAP + Power BI + Tableau,15
+Excel,3,Financial Analyst,1,66,Frequency,SAP + Power BI + SQL,27
+Excel,3,Financial Analyst,1,66,Coverage,SAP + Power BI + SQL,27
+Excel,3,Financial Analyst,1,66,Graph,SAP + Power BI + Tableau,19
+Excel,3,Financial Analyst,2,42,Frequency,SAP + Power BI + SQL,14
+Excel,3,Financial Analyst,2,42,Coverage,SAP + Power BI + SQL,14
+Excel,3,Financial Analyst,2,42,Graph,SAP + Power BI + Tableau,14
+Excel,3,Financial Analyst,3,60,Frequency,SAP + Power BI + SQL,26
+Excel,3,Financial Analyst,3,60,Coverage,SAP + Power BI + SQL,26
+Excel,3,Financial Analyst,3,60,Graph,SAP + Power BI + Tableau,23
+Excel,3,Financial Analyst,4,59,Frequency,SAP + Power BI + SQL,16
+Excel,3,Financial Analyst,4,59,Coverage,SAP + Power BI + SQL,16
+Excel,3,Financial Analyst,4,59,Graph,SAP + Power BI + Tableau,15
+Excel,3,Machine Learning Engineer,0,14,Frequency,Python + TensorFlow + PyTorch,5
+Excel,3,Machine Learning Engineer,0,14,Coverage,Python + TensorFlow + PyTorch,5
+Excel,3,Machine Learning Engineer,0,14,Graph,Python + TensorFlow + PyTorch,5
+Excel,3,Machine Learning Engineer,1,18,Frequency,Python + PyTorch + TensorFlow,4
+Excel,3,Machine Learning Engineer,1,18,Coverage,Python + PyTorch + TensorFlow,4
+Excel,3,Machine Learning Engineer,1,18,Graph,Java + Scala + Spark,0
+Excel,3,Machine Learning Engineer,2,11,Frequency,Python + TensorFlow + PyTorch,6
+Excel,3,Machine Learning Engineer,2,11,Coverage,Python + TensorFlow + PyTorch,6
+Excel,3,Machine Learning Engineer,2,11,Graph,Python + TensorFlow + PyTorch,6
+Excel,3,Machine Learning Engineer,3,14,Frequency,Python + PyTorch + TensorFlow,2
+Excel,3,Machine Learning Engineer,3,14,Coverage,Python + PyTorch + TensorFlow,2
+Excel,3,Machine Learning Engineer,3,14,Graph,Python + PyTorch + TensorFlow,2
+Excel,3,Machine Learning Engineer,4,14,Frequency,Python + PyTorch + TensorFlow,1
+Excel,3,Machine Learning Engineer,4,14,Coverage,Python + PyTorch + TensorFlow,1
+Excel,3,Machine Learning Engineer,4,14,Graph,Python + PyTorch + TensorFlow,1
+Python,1,Business Analyst,0,65,Frequency,Excel,10
+Python,1,Business Analyst,0,65,Coverage,Excel,10
+Python,1,Business Analyst,0,65,Graph,GCP,0
+Python,1,Business Analyst,1,66,Frequency,Excel,13
+Python,1,Business Analyst,1,66,Coverage,Excel,13
+Python,1,Business Analyst,1,66,Graph,SQL,7
+Python,1,Business Analyst,2,51,Frequency,Excel,6
+Python,1,Business Analyst,2,51,Coverage,Excel,6
+Python,1,Business Analyst,2,51,Graph,Redshift,0
+Python,1,Business Analyst,3,70,Frequency,Excel,8
+Python,1,Business Analyst,3,70,Coverage,Excel,8
+Python,1,Business Analyst,3,70,Graph,SQL,9
+Python,1,Business Analyst,4,69,Frequency,Excel,12
+Python,1,Business Analyst,4,69,Coverage,Excel,12
+Python,1,Business Analyst,4,69,Graph,SQL,9
+Python,1,Business Intelligence Analyst,0,6,Frequency,SQL,1
+Python,1,Business Intelligence Analyst,0,6,Coverage,SQL,1
+Python,1,Business Intelligence Analyst,0,6,Graph,Power BI,0
+Python,1,Business Intelligence Analyst,1,7,Frequency,SQL,0
+Python,1,Business Intelligence Analyst,1,7,Coverage,SQL,0
+Python,1,Business Intelligence Analyst,1,7,Graph,Power BI,0
+Python,1,Business Intelligence Analyst,2,5,Frequency,SQL,0
+Python,1,Business Intelligence Analyst,2,5,Coverage,SQL,0
+Python,1,Business Intelligence Analyst,2,5,Graph,Power BI,0
+Python,1,Business Intelligence Analyst,3,5,Frequency,SQL,1
+Python,1,Business Intelligence Analyst,3,5,Coverage,SQL,1
+Python,1,Business Intelligence Analyst,3,5,Graph,Power BI,0
+Python,1,Business Intelligence Analyst,4,5,Frequency,SQL,0
+Python,1,Business Intelligence Analyst,4,5,Coverage,SQL,0
+Python,1,Business Intelligence Analyst,4,5,Graph,Databricks,0
+Python,1,Data Analyst,0,53,Frequency,SQL,5
+Python,1,Data Analyst,0,53,Coverage,Excel,4
+Python,1,Data Analyst,0,53,Graph,SQL,5
+Python,1,Data Analyst,1,65,Frequency,SQL,6
+Python,1,Data Analyst,1,65,Coverage,SQL,6
+Python,1,Data Analyst,1,65,Graph,SQL,6
+Python,1,Data Analyst,2,49,Frequency,SQL,8
+Python,1,Data Analyst,2,49,Coverage,SQL,8
+Python,1,Data Analyst,2,49,Graph,SQL,8
+Python,1,Data Analyst,3,55,Frequency,SQL,5
+Python,1,Data Analyst,3,55,Coverage,Excel,3
+Python,1,Data Analyst,3,55,Graph,SQL,5
+Python,1,Data Analyst,4,67,Frequency,SQL,8
+Python,1,Data Analyst,4,67,Coverage,Excel,4
+Python,1,Data Analyst,4,67,Graph,SQL,8
+Python,1,Data Engineer,0,55,Frequency,SQL,3
+Python,1,Data Engineer,0,55,Coverage,SQL,3
+Python,1,Data Engineer,0,55,Graph,SQL,3
+Python,1,Data Engineer,1,64,Frequency,SQL,4
+Python,1,Data Engineer,1,64,Coverage,SQL,4
+Python,1,Data Engineer,1,64,Graph,SQL,4
+Python,1,Data Engineer,2,74,Frequency,SQL,3
+Python,1,Data Engineer,2,74,Coverage,SQL,3
+Python,1,Data Engineer,2,74,Graph,SQL,3
+Python,1,Data Engineer,3,52,Frequency,SQL,3
+Python,1,Data Engineer,3,52,Coverage,SQL,3
+Python,1,Data Engineer,3,52,Graph,SQL,3
+Python,1,Data Engineer,4,76,Frequency,SQL,2
+Python,1,Data Engineer,4,76,Coverage,SQL,2
+Python,1,Data Engineer,4,76,Graph,SQL,2
+Python,1,Data Scientist,0,40,Frequency,SQL,6
+Python,1,Data Scientist,0,40,Coverage,SQL,6
+Python,1,Data Scientist,0,40,Graph,SQL,6
+Python,1,Data Scientist,1,34,Frequency,SQL,9
+Python,1,Data Scientist,1,34,Coverage,SQL,9
+Python,1,Data Scientist,1,34,Graph,SQL,9
+Python,1,Data Scientist,2,34,Frequency,SQL,6
+Python,1,Data Scientist,2,34,Coverage,SQL,6
+Python,1,Data Scientist,2,34,Graph,SQL,6
+Python,1,Data Scientist,3,42,Frequency,SQL,6
+Python,1,Data Scientist,3,42,Coverage,SQL,6
+Python,1,Data Scientist,3,42,Graph,SQL,6
+Python,1,Data Scientist,4,51,Frequency,SQL,3
+Python,1,Data Scientist,4,51,Coverage,SQL,3
+Python,1,Data Scientist,4,51,Graph,SQL,3
+Python,1,Financial Analyst,0,42,Frequency,Excel,21
+Python,1,Financial Analyst,0,42,Coverage,Excel,21
+Python,1,Financial Analyst,0,42,Graph,SQL,1
+Python,1,Financial Analyst,1,66,Frequency,Excel,32
+Python,1,Financial Analyst,1,66,Coverage,Excel,32
+Python,1,Financial Analyst,1,66,Graph,Excel,32
+Python,1,Financial Analyst,2,42,Frequency,Excel,18
+Python,1,Financial Analyst,2,42,Coverage,Excel,18
+Python,1,Financial Analyst,2,42,Graph,SQL,0
+Python,1,Financial Analyst,3,60,Frequency,Excel,29
+Python,1,Financial Analyst,3,60,Coverage,Excel,29
+Python,1,Financial Analyst,3,60,Graph,SQL,2
+Python,1,Financial Analyst,4,59,Frequency,Excel,36
+Python,1,Financial Analyst,4,59,Coverage,Excel,36
+Python,1,Financial Analyst,4,59,Graph,SQL,0
+Python,1,Machine Learning Engineer,0,14,Frequency,TensorFlow,0
+Python,1,Machine Learning Engineer,0,14,Coverage,TensorFlow,0
+Python,1,Machine Learning Engineer,0,14,Graph,TensorFlow,0
+Python,1,Machine Learning Engineer,1,18,Frequency,PyTorch,1
+Python,1,Machine Learning Engineer,1,18,Coverage,PyTorch,1
+Python,1,Machine Learning Engineer,1,18,Graph,TensorFlow,2
+Python,1,Machine Learning Engineer,2,11,Frequency,TensorFlow,0
+Python,1,Machine Learning Engineer,2,11,Coverage,TensorFlow,0
+Python,1,Machine Learning Engineer,2,11,Graph,TensorFlow,0
+Python,1,Machine Learning Engineer,3,14,Frequency,PyTorch,0
+Python,1,Machine Learning Engineer,3,14,Coverage,PyTorch,0
+Python,1,Machine Learning Engineer,3,14,Graph,PyTorch,0
+Python,1,Machine Learning Engineer,4,14,Frequency,PyTorch,0
+Python,1,Machine Learning Engineer,4,14,Coverage,PyTorch,0
+Python,1,Machine Learning Engineer,4,14,Graph,PyTorch,0
+Python,2,Business Analyst,0,65,Frequency,Excel + SQL,23
+Python,2,Business Analyst,0,65,Coverage,Excel + SQL,23
+Python,2,Business Analyst,0,65,Graph,BigQuery + Looker,0
+Python,2,Business Analyst,1,66,Frequency,Excel + SQL,23
+Python,2,Business Analyst,1,66,Coverage,Excel + SQL,23
+Python,2,Business Analyst,1,66,Graph,Excel + SQL,23
+Python,2,Business Analyst,2,51,Frequency,Excel + SQL,10
+Python,2,Business Analyst,2,51,Coverage,Excel + SQL,10
+Python,2,Business Analyst,2,51,Graph,Docker + Kubernetes,0
+Python,2,Business Analyst,3,70,Frequency,Excel + SQL,24
+Python,2,Business Analyst,3,70,Coverage,Excel + SQL,24
+Python,2,Business Analyst,3,70,Graph,Docker + Kubernetes,0
+Python,2,Business Analyst,4,69,Frequency,Excel + SQL,29
+Python,2,Business Analyst,4,69,Coverage,Excel + SQL,29
+Python,2,Business Analyst,4,69,Graph,Docker + Kubernetes,0
+Python,2,Business Intelligence Analyst,0,6,Frequency,SQL + Power BI,1
+Python,2,Business Intelligence Analyst,0,6,Coverage,SQL + Power BI,1
+Python,2,Business Intelligence Analyst,0,6,Graph,AWS + Spark,0
+Python,2,Business Intelligence Analyst,1,7,Frequency,SQL + Tableau,0
+Python,2,Business Intelligence Analyst,1,7,Coverage,SQL + Power BI,0
+Python,2,Business Intelligence Analyst,1,7,Graph,AWS + Spark,0
+Python,2,Business Intelligence Analyst,2,5,Frequency,SQL + Tableau,1
+Python,2,Business Intelligence Analyst,2,5,Coverage,SQL + Excel,0
+Python,2,Business Intelligence Analyst,2,5,Graph,SQL + Power BI,1
+Python,2,Business Intelligence Analyst,3,5,Frequency,SQL + Tableau,1
+Python,2,Business Intelligence Analyst,3,5,Coverage,SQL + Power BI,1
+Python,2,Business Intelligence Analyst,3,5,Graph,AWS + Spark,0
+Python,2,Business Intelligence Analyst,4,5,Frequency,SQL + Tableau,0
+Python,2,Business Intelligence Analyst,4,5,Coverage,SQL + Excel,0
+Python,2,Business Intelligence Analyst,4,5,Graph,AWS + Spark,0
+Python,2,Data Analyst,0,53,Frequency,SQL + Excel,18
+Python,2,Data Analyst,0,53,Coverage,SQL + Excel,18
+Python,2,Data Analyst,0,53,Graph,SQL + Tableau,9
+Python,2,Data Analyst,1,65,Frequency,SQL + Excel,23
+Python,2,Data Analyst,1,65,Coverage,SQL + Excel,23
+Python,2,Data Analyst,1,65,Graph,SQL + Tableau,6
+Python,2,Data Analyst,2,49,Frequency,SQL + Excel,21
+Python,2,Data Analyst,2,49,Coverage,SQL + Excel,21
+Python,2,Data Analyst,2,49,Graph,SQL + Tableau,12
+Python,2,Data Analyst,3,55,Frequency,SQL + Excel,11
+Python,2,Data Analyst,3,55,Coverage,SQL + Excel,11
+Python,2,Data Analyst,3,55,Graph,SQL + Tableau,7
+Python,2,Data Analyst,4,67,Frequency,SQL + Excel,21
+Python,2,Data Analyst,4,67,Coverage,SQL + Excel,21
+Python,2,Data Analyst,4,67,Graph,SQL + Tableau,12
+Python,2,Data Engineer,0,55,Frequency,SQL + AWS,4
+Python,2,Data Engineer,0,55,Coverage,SQL + AWS,4
+Python,2,Data Engineer,0,55,Graph,SQL + AWS,4
+Python,2,Data Engineer,1,64,Frequency,SQL + AWS,9
+Python,2,Data Engineer,1,64,Coverage,SQL + Azure,6
+Python,2,Data Engineer,1,64,Graph,SQL + Spark,5
+Python,2,Data Engineer,2,74,Frequency,SQL + AWS,5
+Python,2,Data Engineer,2,74,Coverage,SQL + AWS,5
+Python,2,Data Engineer,2,74,Graph,SQL + AWS,5
+Python,2,Data Engineer,3,52,Frequency,SQL + AWS,3
+Python,2,Data Engineer,3,52,Coverage,SQL + AWS,3
+Python,2,Data Engineer,3,52,Graph,SQL + AWS,3
+Python,2,Data Engineer,4,76,Frequency,SQL + AWS,3
+Python,2,Data Engineer,4,76,Coverage,SQL + AWS,3
+Python,2,Data Engineer,4,76,Graph,SQL + AWS,3
+Python,2,Data Scientist,0,40,Frequency,SQL + Spark,7
+Python,2,Data Scientist,0,40,Coverage,SQL + Spark,7
+Python,2,Data Scientist,0,40,Graph,SQL + Tableau,6
+Python,2,Data Scientist,1,34,Frequency,SQL + Spark,10
+Python,2,Data Scientist,1,34,Coverage,SQL + Spark,10
+Python,2,Data Scientist,1,34,Graph,SQL + Tableau,9
+Python,2,Data Scientist,2,34,Frequency,SQL + Spark,6
+Python,2,Data Scientist,2,34,Coverage,SQL + Spark,6
+Python,2,Data Scientist,2,34,Graph,SQL + Spark,6
+Python,2,Data Scientist,3,42,Frequency,SQL + Spark,6
+Python,2,Data Scientist,3,42,Coverage,SQL + Spark,6
+Python,2,Data Scientist,3,42,Graph,SQL + Tableau,7
+Python,2,Data Scientist,4,51,Frequency,SQL + Tableau,3
+Python,2,Data Scientist,4,51,Coverage,SQL + SAS,4
+Python,2,Data Scientist,4,51,Graph,SQL + Tableau,3
+Python,2,Financial Analyst,0,42,Frequency,Excel + SAP,30
+Python,2,Financial Analyst,0,42,Coverage,Excel + SAP,30
+Python,2,Financial Analyst,0,42,Graph,Excel + SQL,24
+Python,2,Financial Analyst,1,66,Frequency,Excel + SAP,43
+Python,2,Financial Analyst,1,66,Coverage,Excel + SAP,43
+Python,2,Financial Analyst,1,66,Graph,Excel + Power BI,38
+Python,2,Financial Analyst,2,42,Frequency,Excel + SAP,24
+Python,2,Financial Analyst,2,42,Coverage,Excel + SAP,24
+Python,2,Financial Analyst,2,42,Graph,Excel + SQL,21
+Python,2,Financial Analyst,3,60,Frequency,Excel + SAP,41
+Python,2,Financial Analyst,3,60,Coverage,Excel + SAP,41
+Python,2,Financial Analyst,3,60,Graph,Excel + SQL,33
+Python,2,Financial Analyst,4,59,Frequency,Excel + SAP,41
+Python,2,Financial Analyst,4,59,Coverage,Excel + SAP,41
+Python,2,Financial Analyst,4,59,Graph,Excel + SQL,39
+Python,2,Machine Learning Engineer,0,14,Frequency,TensorFlow + PyTorch,1
+Python,2,Machine Learning Engineer,0,14,Coverage,TensorFlow + PyTorch,1
+Python,2,Machine Learning Engineer,0,14,Graph,TensorFlow + PyTorch,1
+Python,2,Machine Learning Engineer,1,18,Frequency,PyTorch + TensorFlow,3
+Python,2,Machine Learning Engineer,1,18,Coverage,PyTorch + TensorFlow,3
+Python,2,Machine Learning Engineer,1,18,Graph,PyTorch + TensorFlow,3
+Python,2,Machine Learning Engineer,2,11,Frequency,TensorFlow + PyTorch,3
+Python,2,Machine Learning Engineer,2,11,Coverage,TensorFlow + PyTorch,3
+Python,2,Machine Learning Engineer,2,11,Graph,TensorFlow + PyTorch,3
+Python,2,Machine Learning Engineer,3,14,Frequency,PyTorch + TensorFlow,0
+Python,2,Machine Learning Engineer,3,14,Coverage,PyTorch + TensorFlow,0
+Python,2,Machine Learning Engineer,3,14,Graph,PyTorch + TensorFlow,0
+Python,2,Machine Learning Engineer,4,14,Frequency,PyTorch + TensorFlow,1
+Python,2,Machine Learning Engineer,4,14,Coverage,PyTorch + TensorFlow,1
+Python,2,Machine Learning Engineer,4,14,Graph,PyTorch + TensorFlow,1
+Python,3,Business Analyst,0,65,Frequency,Excel + SQL + Jira,35
+Python,3,Business Analyst,0,65,Coverage,Excel + SQL + Jira,35
+Python,3,Business Analyst,0,65,Graph,GCP + Docker + Kubernetes,0
+Python,3,Business Analyst,1,66,Frequency,Excel + SQL + Jira,32
+Python,3,Business Analyst,1,66,Coverage,Excel + SQL + Jira,32
+Python,3,Business Analyst,1,66,Graph,Excel + SQL + Power BI,29
+Python,3,Business Analyst,2,51,Frequency,Excel + SQL + Jira,26
+Python,3,Business Analyst,2,51,Coverage,Excel + SQL + Jira,26
+Python,3,Business Analyst,2,51,Graph,AWS + Docker + Kubernetes,0
+Python,3,Business Analyst,3,70,Frequency,Excel + SQL + Jira,38
+Python,3,Business Analyst,3,70,Coverage,Excel + SQL + Jira,38
+Python,3,Business Analyst,3,70,Graph,AWS + Docker + Kubernetes,0
+Python,3,Business Analyst,4,69,Frequency,Excel + SQL + Jira,41
+Python,3,Business Analyst,4,69,Coverage,Excel + SQL + Jira,41
+Python,3,Business Analyst,4,69,Graph,GCP + Docker + Kubernetes,0
+Python,3,Business Intelligence Analyst,0,6,Frequency,SQL + Power BI + Tableau,1
+Python,3,Business Intelligence Analyst,0,6,Coverage,SQL + Power BI + Tableau,1
+Python,3,Business Intelligence Analyst,0,6,Graph,Spark + Azure + Scala,0
+Python,3,Business Intelligence Analyst,1,7,Frequency,SQL + Tableau + Power BI,1
+Python,3,Business Intelligence Analyst,1,7,Coverage,SQL + Tableau + Power BI,1
+Python,3,Business Intelligence Analyst,1,7,Graph,Databricks + Azure + Scala,0
+Python,3,Business Intelligence Analyst,2,5,Frequency,SQL + Tableau + Excel,1
+Python,3,Business Intelligence Analyst,2,5,Coverage,SQL + Tableau + Excel,1
+Python,3,Business Intelligence Analyst,2,5,Graph,AWS + MATLAB + Redshift,0
+Python,3,Business Intelligence Analyst,3,5,Frequency,SQL + Tableau + Power BI,1
+Python,3,Business Intelligence Analyst,3,5,Coverage,SQL + Tableau + Power BI,1
+Python,3,Business Intelligence Analyst,3,5,Graph,Databricks + Azure + Scala,0
+Python,3,Business Intelligence Analyst,4,5,Frequency,SQL + Tableau + Excel,0
+Python,3,Business Intelligence Analyst,4,5,Coverage,SQL + Tableau + Excel,0
+Python,3,Business Intelligence Analyst,4,5,Graph,AWS + Spark + Azure,0
+Python,3,Data Analyst,0,53,Frequency,SQL + Excel + Power BI,22
+Python,3,Data Analyst,0,53,Coverage,SQL + Excel + Tableau,24
+Python,3,Data Analyst,0,53,Graph,SQL + Power BI + Tableau,10
+Python,3,Data Analyst,1,65,Frequency,SQL + Excel + Tableau,25
+Python,3,Data Analyst,1,65,Coverage,SQL + Excel + Tableau,25
+Python,3,Data Analyst,1,65,Graph,NumPy + Pandas + scikit-learn,0
+Python,3,Data Analyst,2,49,Frequency,SQL + Excel + Tableau,25
+Python,3,Data Analyst,2,49,Coverage,SQL + Excel + Tableau,25
+Python,3,Data Analyst,2,49,Graph,NumPy + Pandas + scikit-learn,0
+Python,3,Data Analyst,3,55,Frequency,SQL + Excel + Tableau,15
+Python,3,Data Analyst,3,55,Coverage,SQL + Excel + Tableau,15
+Python,3,Data Analyst,3,55,Graph,NumPy + Pandas + scikit-learn,0
+Python,3,Data Analyst,4,67,Frequency,SQL + Excel + Tableau,29
+Python,3,Data Analyst,4,67,Coverage,SQL + Excel + Tableau,29
+Python,3,Data Analyst,4,67,Graph,NumPy + Pandas + scikit-learn,1
+Python,3,Data Engineer,0,55,Frequency,SQL + AWS + Azure,5
+Python,3,Data Engineer,0,55,Coverage,SQL + AWS + Azure,5
+Python,3,Data Engineer,0,55,Graph,SQL + AWS + Spark,5
+Python,3,Data Engineer,1,64,Frequency,SQL + AWS + Spark,10
+Python,3,Data Engineer,1,64,Coverage,SQL + AWS + Azure,11
+Python,3,Data Engineer,1,64,Graph,SQL + AWS + Spark,10
+Python,3,Data Engineer,2,74,Frequency,SQL + AWS + Spark,5
+Python,3,Data Engineer,2,74,Coverage,SQL + AWS + Azure,8
+Python,3,Data Engineer,2,74,Graph,SQL + AWS + Spark,5
+Python,3,Data Engineer,3,52,Frequency,SQL + AWS + Azure,3
+Python,3,Data Engineer,3,52,Coverage,SQL + AWS + Azure,3
+Python,3,Data Engineer,3,52,Graph,SQL + AWS + Spark,5
+Python,3,Data Engineer,4,76,Frequency,SQL + AWS + Spark,5
+Python,3,Data Engineer,4,76,Coverage,SQL + AWS + Azure,7
+Python,3,Data Engineer,4,76,Graph,SQL + AWS + Spark,5
+Python,3,Data Scientist,0,40,Frequency,SQL + Spark + AWS,8
+Python,3,Data Scientist,0,40,Coverage,SQL + Spark + SAS,7
+Python,3,Data Scientist,0,40,Graph,SQL + Tableau + Power BI,8
+Python,3,Data Scientist,1,34,Frequency,SQL + Spark + AWS,11
+Python,3,Data Scientist,1,34,Coverage,SQL + Spark + SAS,11
+Python,3,Data Scientist,1,34,Graph,PyTorch + Docker + Kubernetes,0
+Python,3,Data Scientist,2,34,Frequency,SQL + Spark + AWS,6
+Python,3,Data Scientist,2,34,Coverage,SQL + Spark + AWS,6
+Python,3,Data Scientist,2,34,Graph,SQL + Tableau + Power BI,9
+Python,3,Data Scientist,3,42,Frequency,SQL + Spark + AWS,6
+Python,3,Data Scientist,3,42,Coverage,SQL + Spark + AWS,6
+Python,3,Data Scientist,3,42,Graph,PyTorch + Docker + Kubernetes,1
+Python,3,Data Scientist,4,51,Frequency,SQL + Tableau + Spark,7
+Python,3,Data Scientist,4,51,Coverage,SQL + Tableau + SAS,4
+Python,3,Data Scientist,4,51,Graph,SQL + Tableau + Power BI,4
+Python,3,Financial Analyst,0,42,Frequency,Excel + SAP + Power BI,34
+Python,3,Financial Analyst,0,42,Coverage,Excel + SAP + Power BI,34
+Python,3,Financial Analyst,0,42,Graph,Excel + Power BI + SQL,27
+Python,3,Financial Analyst,1,66,Frequency,Excel + SAP + Power BI,51
+Python,3,Financial Analyst,1,66,Coverage,Excel + SAP + Power BI,51
+Python,3,Financial Analyst,1,66,Graph,Excel + SAP + Power BI,51
+Python,3,Financial Analyst,2,42,Frequency,Excel + SAP + Power BI,28
+Python,3,Financial Analyst,2,42,Coverage,Excel + SAP + Power BI,28
+Python,3,Financial Analyst,2,42,Graph,Excel + Power BI + SQL,24
+Python,3,Financial Analyst,3,60,Frequency,Excel + SAP + Power BI,49
+Python,3,Financial Analyst,3,60,Coverage,Excel + SAP + Power BI,49
+Python,3,Financial Analyst,3,60,Graph,Excel + SQL + Tableau,34
+Python,3,Financial Analyst,4,59,Frequency,Excel + SAP + Power BI,47
+Python,3,Financial Analyst,4,59,Coverage,Excel + SAP + Power BI,47
+Python,3,Financial Analyst,4,59,Graph,Excel + Power BI + SQL,44
+Python,3,Machine Learning Engineer,0,14,Frequency,TensorFlow + PyTorch + Java,1
+Python,3,Machine Learning Engineer,0,14,Coverage,TensorFlow + PyTorch + Java,1
+Python,3,Machine Learning Engineer,0,14,Graph,TensorFlow + PyTorch + Spark,1
+Python,3,Machine Learning Engineer,1,18,Frequency,PyTorch + TensorFlow + Azure,3
+Python,3,Machine Learning Engineer,1,18,Coverage,PyTorch + TensorFlow + Java,4
+Python,3,Machine Learning Engineer,1,18,Graph,Java + Scala + Spark,1
+Python,3,Machine Learning Engineer,2,11,Frequency,TensorFlow + PyTorch + Java,3
+Python,3,Machine Learning Engineer,2,11,Coverage,TensorFlow + PyTorch + Java,3
+Python,3,Machine Learning Engineer,2,11,Graph,TensorFlow + PyTorch + Java,3
+Python,3,Machine Learning Engineer,3,14,Frequency,PyTorch + TensorFlow + AWS,1
+Python,3,Machine Learning Engineer,3,14,Coverage,PyTorch + TensorFlow + Java,1
+Python,3,Machine Learning Engineer,3,14,Graph,PyTorch + TensorFlow + Spark,1
+Python,3,Machine Learning Engineer,4,14,Frequency,PyTorch + TensorFlow + AWS,1
+Python,3,Machine Learning Engineer,4,14,Coverage,PyTorch + TensorFlow + Java,2
+Python,3,Machine Learning Engineer,4,14,Graph,PyTorch + TensorFlow + Spark,1

@@ -1,0 +1,87 @@
+# Canonical tool labels
+
+- .NET
+- Active Directory
+- After Effects
+- Airflow
+- Alteryx
+- Angular
+- Ansible
+- Asana
+- AutoCAD
+- AWS
+- Azure
+- Bash
+- BigQuery
+- C#
+- C++
+- Cisco
+- Confluence
+- CSS
+- Databricks
+- dbt
+- Django
+- Docker
+- Excel
+- Figma
+- GCP
+- Git
+- GitHub
+- Google Analytics
+- Hadoop
+- HTML
+- HubSpot
+- Illustrator
+- InDesign
+- Java
+- JavaScript
+- Jenkins
+- Jira
+- Kafka
+- Kubernetes
+- Linux
+- Looker
+- MATLAB
+- MongoDB
+- MS Project
+- NetSuite
+- Node.js
+- NumPy
+- Oracle
+- Pandas
+- Photoshop
+- PHP
+- Power BI
+- PowerPoint
+- PowerShell
+- Primavera
+- Python
+- PyTorch
+- QuickBooks
+- React
+- Redis
+- Redshift
+- REST API
+- Revit
+- Ruby
+- Salesforce
+- SAP
+- SAS
+- Scala
+- scikit-learn
+- ServiceNow
+- SharePoint
+- Snowflake
+- Spark
+- Splunk
+- SQL
+- Tableau
+- TensorFlow
+- Terraform
+- TypeScript
+- Unix
+- Visio
+- VMware
+- Vue
+- WordPress
+- Workday
